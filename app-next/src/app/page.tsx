@@ -330,7 +330,7 @@ export default function Home() {
           <div className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
             <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
               <Image
-                src="/assets/civil-sewer-pipeline-contracting.jpg"
+                src="/assets/civil-sewer-pipeline-contracting-hd.jpg"
                 alt=""
                 aria-hidden="true"
                 fill
@@ -338,8 +338,8 @@ export default function Home() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <Image
-                src="/assets/civil-sewer-pipeline-contracting.jpg"
-                alt="Civil, Sewer & Pipeline Contracting"
+                src="/assets/civil-sewer-pipeline-contracting-hd.jpg"
+                alt="Civil, Sewer & Pipeline Contracting - External Sewer Lines, Drain Networks, RCC Chambers & Main Water Pipelines"
                 fill
                 className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
