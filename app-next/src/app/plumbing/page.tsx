@@ -168,12 +168,12 @@ export default function PlumbingPage() {
               className="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200 hover:border-[#1E9BF0]/60 hover:shadow-md transition-all flex flex-col justify-between group"
             >
               {svc.image && (
-                <div className="relative h-44 w-full overflow-hidden bg-slate-100">
+                <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
                   <Image
                     src={svc.image}
                     alt={svc.name}
                     fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-300"
+                    className="object-contain group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
                   <div className="absolute top-3 left-3">
