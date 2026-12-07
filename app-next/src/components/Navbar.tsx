@@ -26,9 +26,9 @@ export default function Navbar() {
   const [locationsDropdownOpen, setLocationsDropdownOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-[#0B1F5C]/95 backdrop-blur-md border-b border-blue-900/60 text-white shadow-xl">
+    <header className="sticky top-0 z-50 shadow-lg">
       {/* Top Notification & Service Area Banner */}
-      <div className="bg-[#07153D] text-xs py-1.5 px-4 border-b border-blue-900/40">
+      <div className="bg-[#07153D] text-white text-xs py-1.5 px-4 border-b border-blue-900/40">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-slate-300">
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1.5 text-amber-400 font-semibold">
@@ -62,11 +62,19 @@ export default function Navbar() {
       </div>
 
       {/* Main Navigation Bar */}
+      <div className="bg-white/95 backdrop-blur-md border-b border-slate-200 text-[#0B1F5C]">
       <nav className="max-w-7xl mx-auto px-4 py-2 sm:py-2.5 flex items-center justify-between gap-4">
-        {/* Brand Logo - Custom Designed Vector Brandmark */}
+        {/* Brand Logo - Transparent User Logo */}
         <Link href="/" className="flex items-center group shrink-0 py-0.5" aria-label="M A ENTERPRISES Home">
-          <div className="relative h-11 sm:h-12 md:h-13 lg:h-14 xl:h-15 w-auto flex items-center group-hover:scale-[1.02] transition-transform duration-300">
-            <BrandLogo className="h-10 sm:h-11 md:h-12 lg:h-13 xl:h-14 w-auto" />
+          <div className="relative flex items-center group-hover:scale-[1.02] transition-transform duration-300">
+            <Image
+              src="/assets/ma-enterprises-header-logo-clean.png"
+              alt="MA Enterprises - Plumbing & Construction"
+              width={872}
+              height={121}
+              priority
+              className="h-9 sm:h-10 md:h-11 lg:h-12 w-auto object-contain brightness-105 contrast-105"
+            />
           </div>
         </Link>
 
@@ -74,38 +82,38 @@ export default function Navbar() {
         <div className="hidden lg:flex items-center gap-3.5 xl:gap-5 text-xs xl:text-sm font-semibold">
           <Link
             href="/"
-            className="text-slate-200 hover:text-white transition-colors"
+            className="text-slate-700 hover:text-[#0B1F5C] transition-colors"
           >
             Home
           </Link>
 
           <Link
             href="/plumbing"
-            className="flex items-center gap-1.5 text-slate-200 hover:text-[#1E9BF0] transition-colors"
+            className="flex items-center gap-1.5 text-slate-700 hover:text-[#1E9BF0] transition-colors"
           >
-            <Wrench className="w-4 h-4 text-sky-400" />
+            <Wrench className="w-4 h-4 text-[#1E9BF0]" />
             <span>Plumbing (48 Items)</span>
           </Link>
 
           <Link
             href="/#contractor-showcase"
-            className="flex items-center gap-1.5 text-slate-200 hover:text-amber-400 transition-colors"
+            className="flex items-center gap-1.5 text-slate-700 hover:text-amber-600 transition-colors"
           >
-            <Award className="w-4 h-4 text-amber-400" />
+            <Award className="w-4 h-4 text-amber-500" />
             <span>Contractor Rates</span>
           </Link>
 
           <Link
             href="/#rate-card"
-            className="flex items-center gap-1.5 text-slate-200 hover:text-sky-300 transition-colors"
+            className="flex items-center gap-1.5 text-slate-700 hover:text-[#1E9BF0] transition-colors"
           >
-            <FileText className="w-4 h-4 text-sky-400" />
+            <FileText className="w-4 h-4 text-[#1E9BF0]" />
             <span>2026 Price List</span>
           </Link>
 
           <Link
             href="/#visit-charges"
-            className="text-slate-200 hover:text-white transition-colors"
+            className="text-slate-700 hover:text-[#0B1F5C] transition-colors"
           >
             Visit Charges
           </Link>
@@ -115,7 +123,7 @@ export default function Navbar() {
             <button
               onClick={() => setLocationsDropdownOpen(!locationsDropdownOpen)}
               onMouseEnter={() => setLocationsDropdownOpen(true)}
-              className="flex items-center gap-1 text-slate-200 hover:text-white transition-colors py-1 cursor-pointer"
+              className="flex items-center gap-1 text-slate-700 hover:text-[#0B1F5C] transition-colors py-1 cursor-pointer"
             >
               <span>Areas</span>
               <ChevronDown className="w-4 h-4" />
@@ -124,17 +132,17 @@ export default function Navbar() {
             {locationsDropdownOpen && (
               <div
                 onMouseLeave={() => setLocationsDropdownOpen(false)}
-                className="absolute top-full left-0 mt-2 w-56 rounded-xl bg-[#07153D] border border-blue-900/60 p-2 shadow-2xl z-50"
+                className="absolute top-full left-0 mt-2 w-56 rounded-xl bg-white border border-slate-200 p-2 shadow-2xl z-50"
               >
                 {locationsData.map((loc) => (
                   <Link
                     key={loc.slug}
                     href={`/locations/${loc.slug}`}
                     onClick={() => setLocationsDropdownOpen(false)}
-                    className="flex items-center justify-between px-3 py-2 rounded-lg text-xs text-slate-300 hover:bg-[#0B1F5C] hover:text-white transition-colors"
+                    className="flex items-center justify-between px-3 py-2 rounded-lg text-xs text-slate-700 hover:bg-blue-50 hover:text-[#0B1F5C] transition-colors"
                   >
                     <span>{loc.city}</span>
-                    <span className="text-[10px] text-sky-400">
+                    <span className="text-[10px] text-[#1E9BF0] font-semibold">
                       {loc.region}
                     </span>
                   </Link>
@@ -145,21 +153,21 @@ export default function Navbar() {
 
           <Link
             href="/gallery"
-            className="text-slate-200 hover:text-white transition-colors"
+            className="text-slate-700 hover:text-[#0B1F5C] transition-colors"
           >
             Showcase
           </Link>
 
           <Link
             href="/about"
-            className="text-slate-200 hover:text-white transition-colors"
+            className="text-slate-700 hover:text-[#0B1F5C] transition-colors"
           >
             About
           </Link>
 
           <Link
             href="/contact"
-            className="text-slate-200 hover:text-white transition-colors"
+            className="text-slate-700 hover:text-[#0B1F5C] transition-colors"
           >
             Contact
           </Link>
@@ -169,9 +177,9 @@ export default function Navbar() {
         <div className="hidden sm:flex items-center gap-3 shrink-0">
           <a
             href="tel:8800984286"
-            className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition-all hover:scale-105"
+            className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0B1F5C]/5 hover:bg-[#0B1F5C]/10 text-[#0B1F5C] font-bold text-xs border border-[#0B1F5C]/20 transition-all hover:scale-105"
           >
-            <Phone className="w-3.5 h-3.5 text-sky-400" />
+            <Phone className="w-3.5 h-3.5 text-[#1E9BF0]" />
             <span>8800984286</span>
           </a>
 
@@ -189,12 +197,13 @@ export default function Navbar() {
         {/* Mobile Hamburger Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="lg:hidden p-2 rounded-lg bg-blue-900/50 text-slate-200 hover:text-white focus:outline-none"
+          className="lg:hidden p-2 rounded-lg bg-slate-100 text-[#0B1F5C] hover:bg-slate-200 focus:outline-none"
           aria-label="Toggle Navigation Menu"
         >
           {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
       </nav>
+      </div>
 
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
