@@ -301,7 +301,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Ceiling or wall-mounted shower arm, showerhead, and flange mounting with leak-proof Teflon thread sealing.',
-    image: '/assets/real-shower-install.jpg'
+    image: '/assets/shower-installation-hd.jpg'
   },
   {
     id: 'plumb-wall-mixer',
