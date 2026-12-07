@@ -19,7 +19,7 @@ import {
 
 export default function PhotographicHero() {
   return (
-    <section className="relative w-full min-h-[580px] lg:min-h-[680px] flex items-center bg-[#071333] text-white overflow-hidden border-b border-blue-900/60">
+    <section className="relative w-full min-h-[520px] sm:min-h-[580px] lg:min-h-[680px] flex items-center bg-[#071333] text-white overflow-hidden border-b border-blue-900/60">
       {/* 1. High-Definition Full-Width Background Image */}
       <div className="absolute inset-0 z-0 w-full">
         <Image
@@ -28,20 +28,20 @@ export default function PhotographicHero() {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-85 w-full h-full"
+          className="object-cover object-center opacity-80 sm:opacity-85 w-full h-full"
         />
         {/* Navy & Blue Brand Vignette Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C]/92 via-[#0B1F5C]/65 to-[#0B1F5C]/25 z-10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#061233]/80 via-transparent to-[#0B1F5C]/40 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C]/95 via-[#0B1F5C]/80 to-[#0B1F5C]/60 sm:from-[#0B1F5C]/92 sm:via-[#0B1F5C]/65 sm:to-[#0B1F5C]/25 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061233]/85 via-transparent to-[#0B1F5C]/45 z-10" />
       </div>
 
       {/* 2. Hero Content Container */}
-      <div className="relative z-20 max-w-7xl mx-auto px-4 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div className="lg:col-span-8 space-y-6">
+      <div className="relative z-20 max-w-7xl mx-auto px-4 py-10 sm:py-20 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+        <div className="lg:col-span-8 space-y-5 sm:space-y-6">
           {/* Eyebrow Pill */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-sky-300 text-xs font-bold tracking-wide backdrop-blur-md">
-            <ShieldCheck className="w-4 h-4 text-sky-400" />
-            <span className="uppercase tracking-wider text-[11px]">
+          <div className="inline-flex items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-sky-300 text-xs font-bold tracking-wide backdrop-blur-md">
+            <ShieldCheck className="w-4 h-4 text-sky-400 shrink-0" />
+            <span className="uppercase tracking-wider text-[10px] sm:text-[11px]">
               CERTIFIED PLUMBING &amp; CIVIL SERVICES • DELHI NCR
             </span>
           </div>
@@ -76,7 +76,7 @@ export default function PhotographicHero() {
           </div>
 
           {/* Primary Call-to-Actions */}
-          <div className="flex flex-wrap items-center gap-3.5 pt-2">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-3.5 pt-2">
             <a
               href={getWhatsAppEnquiryUrl({
                 department: 'Plumbing & Civil',
@@ -84,7 +84,7 @@ export default function PhotographicHero() {
               })}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 px-7 py-4 rounded-xl bg-[#1E9BF0] hover:bg-[#1880c7] text-white font-bold text-sm shadow-xl shadow-sky-500/25 transition-all hover:scale-105"
+              className="inline-flex items-center justify-center gap-2.5 px-6 sm:px-7 py-3.5 sm:py-4 rounded-xl bg-[#1E9BF0] hover:bg-[#1880c7] text-white font-bold text-sm shadow-xl shadow-sky-500/25 transition-all hover:scale-105"
             >
               <MessageCircle className="w-4 h-4" />
               <span>Get WhatsApp Quote</span>
@@ -92,7 +92,7 @@ export default function PhotographicHero() {
 
             <a
               href="tel:8800984286"
-              className="inline-flex items-center gap-2 px-6 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all hover:scale-105"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/25 backdrop-blur-md transition-all hover:scale-105"
             >
               <Phone className="w-4 h-4 text-sky-400" />
               <span>Call: 8800984286</span>
@@ -100,7 +100,7 @@ export default function PhotographicHero() {
 
             <Link
               href="#rate-card"
-              className="inline-flex items-center gap-2 px-5 py-4 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-slate-200 hover:text-white font-semibold text-sm border border-slate-700 transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3.5 sm:py-4 rounded-xl bg-slate-900/80 hover:bg-slate-900 text-slate-200 hover:text-white font-semibold text-sm border border-slate-700 transition-colors"
             >
               <FileText className="w-4 h-4 text-sky-400" />
               <span>View 2026 Price List</span>

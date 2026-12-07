@@ -206,15 +206,15 @@ export default function Home() {
       {/* 2. STATS & CREDIBILITY STRIP */}
       <section className="bg-[#0B1F5C] text-white py-6 px-4 border-b border-blue-900/60 shadow-inner">
         <div className="max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-          <div className="p-3 border-r border-blue-800/60 last:border-none">
+          <div className="p-3 border-r border-blue-800/60">
             <div className="text-2xl sm:text-3xl font-black text-sky-400">48</div>
             <div className="text-xs text-slate-200 font-medium">Plumbing Services (2026)</div>
           </div>
-          <div className="p-3 border-r border-blue-800/60 last:border-none">
+          <div className="p-3 sm:border-r border-blue-800/60">
             <div className="text-2xl sm:text-3xl font-black text-amber-400">6+</div>
             <div className="text-xs text-slate-200 font-medium">Civil &amp; Pipeline Works</div>
           </div>
-          <div className="p-3 border-r border-blue-800/60 last:border-none">
+          <div className="p-3 border-r border-blue-800/60">
             <div className="text-2xl sm:text-3xl font-black text-white">8</div>
             <div className="text-xs text-slate-200 font-medium">Clear Visit &amp; Inspection Fees</div>
           </div>
@@ -246,19 +246,27 @@ export default function Home() {
             <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
               <Image
                 src="/assets/hd-plumbing-pipes.jpg"
-                alt="Plumbing & Sanitary Solutions"
+                alt=""
+                aria-hidden="true"
                 fill
-                className="object-contain group-hover:scale-105 transition-transform duration-500"
+                className="object-cover blur-md scale-110 opacity-60"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
-              <div className="absolute top-4 left-4 p-2.5 rounded-xl bg-white/90 backdrop-blur-md text-[#1E9BF0] shadow">
+              <Image
+                src="/assets/hd-plumbing-pipes.jpg"
+                alt="Plumbing & Sanitary Solutions"
+                fill
+                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
+              <div className="absolute top-4 left-4 z-20 p-2.5 rounded-xl bg-white/90 backdrop-blur-md text-[#1E9BF0] shadow">
                 <Wrench className="w-6 h-6" />
               </div>
-              <div className="absolute top-4 right-4 text-xs font-bold text-white bg-[#0B1F5C]/90 backdrop-blur-md px-3 py-1 rounded-full border border-white/20">
+              <div className="absolute top-4 right-4 z-20 text-xs font-bold text-white bg-[#0B1F5C]/90 backdrop-blur-md px-3 py-1 rounded-full border border-white/20">
                 48 Services Listed
               </div>
-              <div className="absolute bottom-4 left-4 right-4">
+              <div className="absolute bottom-4 left-4 right-4 z-20">
                 <h3 className="text-xl sm:text-2xl font-black text-white group-hover:text-sky-300 transition-colors">
                   Plumbing &amp; Sanitary Solutions
                 </h3>
@@ -291,7 +299,7 @@ export default function Home() {
                 </ul>
               </div>
 
-              <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+              <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                 <Link
                   href="/plumbing"
                   className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#1E9BF0] hover:text-[#0B1F5C] transition-colors"
@@ -373,7 +381,7 @@ export default function Home() {
                 </ul>
               </div>
 
-              <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+              <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                 <Link
                   href="/#contractor-showcase"
                   className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-600 hover:text-[#0B1F5C] transition-colors"
@@ -435,12 +443,20 @@ export default function Home() {
                 <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
                   <Image
                     src={svc.image}
-                    alt={svc.name}
+                    alt=""
+                    aria-hidden="true"
                     fill
-                    className="object-contain group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover blur-md scale-110 opacity-55"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
-                  <div className="absolute top-3 left-3">
+                  <Image
+                    src={svc.image}
+                    alt={svc.name}
+                    fill
+                    className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-300"
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                  />
+                  <div className="absolute top-3 left-3 z-20">
                     <span
                       className={`text-[10px] font-bold px-2.5 py-1 rounded-md backdrop-blur-sm shadow-xs ${
                         svc.type === 'plumbing'
@@ -555,8 +571,8 @@ export default function Home() {
                         sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
                       />
                     </div>
-                    <div className="p-2.5 space-y-1">
-                      <h4 className="text-[11px] sm:text-xs font-black text-slate-900 line-clamp-1 leading-snug">{svc.title}</h4>
+                    <div className="p-2.5 sm:p-3 space-y-1">
+                      <h4 className="text-xs font-black text-slate-900 line-clamp-2 leading-snug">{svc.title}</h4>
                       <div className="text-xs font-mono font-bold text-[#0B1F5C]">{svc.rate}</div>
                       <p className="text-[10px] text-slate-500 line-clamp-2 leading-tight">{svc.desc}</p>
                     </div>
@@ -633,7 +649,7 @@ export default function Home() {
                     </div>
 
                     <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
-                      <div className="text-right">
+                      <div className="text-left sm:text-right">
                         <span className="font-mono font-black text-sm sm:text-base text-[#0B1F5C] block">
                           {item.rateRange}
                         </span>
@@ -680,31 +696,31 @@ export default function Home() {
                   </span>
                 </div>
 
-                <div className="grid grid-cols-3 gap-3 pt-2">
+                <div className="grid grid-cols-3 gap-2 sm:gap-3 pt-2">
                   {/* 30% Advance */}
-                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/15 text-center space-y-1">
-                    <span className="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-black text-sm sm:text-base font-mono inline-block shadow-md">
+                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-2.5 sm:p-4 border border-white/15 text-center space-y-1">
+                    <span className="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 font-black text-xs sm:text-base font-mono inline-block shadow-md">
                       30%
                     </span>
-                    <h4 className="font-black text-xs text-white pt-1">Advance</h4>
+                    <h4 className="font-black text-[11px] sm:text-xs text-white pt-1">Advance</h4>
                     <p className="text-[10px] text-slate-300 leading-tight">(Work Start)</p>
                   </div>
 
                   {/* 40% Progress */}
-                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/15 text-center space-y-1">
-                    <span className="px-2 py-0.5 rounded-full bg-[#1E9BF0] text-white font-black text-sm sm:text-base font-mono inline-block shadow-md">
+                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-2.5 sm:p-4 border border-white/15 text-center space-y-1">
+                    <span className="px-2 py-0.5 rounded-full bg-[#1E9BF0] text-white font-black text-xs sm:text-base font-mono inline-block shadow-md">
                       40%
                     </span>
-                    <h4 className="font-black text-xs text-white pt-1">During Work</h4>
+                    <h4 className="font-black text-[11px] sm:text-xs text-white pt-1">During Work</h4>
                     <p className="text-[10px] text-slate-300 leading-tight">(In Progress)</p>
                   </div>
 
                   {/* 30% Completion */}
-                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/15 text-center space-y-1">
-                    <span className="px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 font-black text-sm sm:text-base font-mono inline-block shadow-md">
+                  <div className="bg-white/10 backdrop-blur-md rounded-2xl p-2.5 sm:p-4 border border-white/15 text-center space-y-1">
+                    <span className="px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 font-black text-xs sm:text-base font-mono inline-block shadow-md">
                       30%
                     </span>
-                    <h4 className="font-black text-xs text-white pt-1">After</h4>
+                    <h4 className="font-black text-[11px] sm:text-xs text-white pt-1">After</h4>
                     <p className="text-[10px] text-slate-300 leading-tight">(Completion)</p>
                   </div>
                 </div>
@@ -1246,21 +1262,21 @@ export default function Home() {
                 <table className="w-full text-left text-xs">
                   <thead className="bg-[#0B1F5C] text-white uppercase text-[11px] tracking-wider font-semibold">
                     <tr>
-                      <th className="py-3.5 px-4">#</th>
-                      <th className="py-3.5 px-4">Service &amp; Photo</th>
-                      <th className="py-3.5 px-4">Category</th>
-                      <th className="py-3.5 px-4">Starting Price</th>
-                      <th className="py-3.5 px-4 text-right">Instant Action</th>
+                      <th className="py-3.5 px-3 sm:px-4 hidden sm:table-cell">#</th>
+                      <th className="py-3.5 px-3 sm:px-4">Service &amp; Photo</th>
+                      <th className="py-3.5 px-3 sm:px-4 hidden md:table-cell">Category</th>
+                      <th className="py-3.5 px-3 sm:px-4">Starting Price</th>
+                      <th className="py-3.5 px-3 sm:px-4 text-right">Instant Action</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-slate-100">
                     {filteredRates.map((svc, idx) => (
                       <tr key={svc.id} className="hover:bg-slate-50 transition-colors">
-                        <td className="py-3 px-4 font-mono text-slate-400">{idx + 1}</td>
-                        <td className="py-3 px-4">
-                          <div className="flex items-center gap-3">
+                        <td className="py-3 px-3 sm:px-4 font-mono text-slate-400 hidden sm:table-cell">{idx + 1}</td>
+                        <td className="py-3 px-3 sm:px-4">
+                          <div className="flex items-center gap-2.5 sm:gap-3">
                             {svc.image && (
-                              <div className="relative w-14 h-14 rounded-lg overflow-hidden shrink-0 border border-slate-200 bg-slate-100 shadow-xs">
+                              <div className="relative w-12 h-12 sm:w-14 sm:h-14 rounded-lg overflow-hidden shrink-0 border border-slate-200 bg-slate-100 shadow-xs">
                                 <Image
                                   src={svc.image}
                                   alt={svc.name}
@@ -1280,7 +1296,7 @@ export default function Home() {
                             </div>
                           </div>
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-3 sm:px-4 hidden md:table-cell">
                           <span
                             className={`inline-block px-2.5 py-1 rounded-md text-[10px] font-bold ${
                               svc.serviceType === 'plumbing'
@@ -1291,13 +1307,13 @@ export default function Home() {
                             {svc.category}
                           </span>
                         </td>
-                        <td className="py-3 px-4">
-                          <span className="font-mono font-bold text-[#0B1F5C] text-sm">
+                        <td className="py-3 px-3 sm:px-4 whitespace-nowrap">
+                          <span className="font-mono font-bold text-[#0B1F5C] text-sm block sm:inline">
                             {svc.priceFormatted}
                           </span>{' '}
                           <span className="text-[10px] text-slate-400">({svc.unit})</span>
                         </td>
-                        <td className="py-3 px-4 text-right">
+                        <td className="py-3 px-3 sm:px-4 text-right">
                           <div className="inline-flex items-center gap-2">
                             <a
                               href="tel:8800984286"
@@ -1363,13 +1379,21 @@ export default function Home() {
                   <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
                     <Image
                       src={visit.image}
-                      alt={visit.title}
+                      alt=""
+                      aria-hidden="true"
                       fill
-                      className="object-contain group-hover:scale-105 transition-transform duration-500"
+                      className="object-cover blur-md scale-110 opacity-55"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
-                    <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                    <Image
+                      src={visit.image}
+                      alt={visit.title}
+                      fill
+                      className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
+                    />
+                    <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
+                    <div className="absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2">
                       {visit.badge && (
                         <span className="text-[10px] font-bold px-2.5 py-1 rounded-full bg-[#0B1F5C]/90 text-sky-300 backdrop-blur-xs border border-sky-400/30">
                           {visit.badge}

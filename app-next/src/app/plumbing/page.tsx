@@ -143,12 +143,12 @@ export default function PlumbingPage() {
           </div>
 
           {/* Category Tabs */}
-          <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
+          <div className="flex items-center gap-2 pt-2 border-t border-slate-100 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
             {categories.map((cat) => (
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer whitespace-nowrap shrink-0 ${
                   selectedCategory === cat
                     ? 'bg-[#0B1F5C] text-white shadow-sm'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
@@ -171,12 +171,20 @@ export default function PlumbingPage() {
                 <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
                   <Image
                     src={svc.image}
-                    alt={svc.name}
+                    alt=""
+                    aria-hidden="true"
                     fill
-                    className="object-contain group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover blur-md scale-110 opacity-55"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
-                  <div className="absolute top-3 left-3">
+                  <Image
+                    src={svc.image}
+                    alt={svc.name}
+                    fill
+                    className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-300"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  />
+                  <div className="absolute top-3 left-3 z-20">
                     <span className="text-[11px] font-semibold px-2.5 py-1 rounded-md bg-white/90 backdrop-blur-sm text-sky-800 shadow-sm border border-white/20">
                       {svc.category}
                     </span>
