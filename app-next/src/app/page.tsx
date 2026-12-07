@@ -320,19 +320,27 @@ export default function Home() {
             <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
               <Image
                 src="/assets/civil-sewer-pipeline-contracting.jpg"
-                alt="Civil, Sewer & Pipeline Contracting"
+                alt=""
+                aria-hidden="true"
                 fill
-                className="object-contain group-hover:scale-105 transition-transform duration-500"
+                className="object-cover blur-md scale-110 opacity-60"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
-              <div className="absolute top-4 left-4 p-2.5 rounded-xl bg-white/90 backdrop-blur-md text-amber-600 shadow">
+              <Image
+                src="/assets/civil-sewer-pipeline-contracting.jpg"
+                alt="Civil, Sewer & Pipeline Contracting"
+                fill
+                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+              <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
+              <div className="absolute top-4 left-4 z-20 p-2.5 rounded-xl bg-white/90 backdrop-blur-md text-amber-600 shadow">
                 <ShieldCheck className="w-6 h-6" />
               </div>
-              <div className="absolute top-4 right-4 text-xs font-bold text-white bg-amber-600/90 backdrop-blur-md px-3 py-1 rounded-full border border-white/20">
+              <div className="absolute top-4 right-4 z-20 text-xs font-bold text-white bg-amber-600/90 backdrop-blur-md px-3 py-1 rounded-full border border-white/20">
                 Contractor Rates
               </div>
-              <div className="absolute bottom-4 left-4 right-4">
+              <div className="absolute bottom-4 left-4 right-4 z-20">
                 <h3 className="text-xl sm:text-2xl font-black text-white group-hover:text-amber-300 transition-colors">
                   Civil, Sewer &amp; Pipeline Contracting
                 </h3>
@@ -533,9 +541,17 @@ export default function Home() {
                     <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
                       <Image
                         src={svc.image}
+                        alt=""
+                        aria-hidden="true"
+                        fill
+                        className="object-cover blur-md scale-110 opacity-55"
+                        sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
+                      />
+                      <Image
+                        src={svc.image}
                         alt={svc.title}
                         fill
-                        className="object-contain group-hover:scale-105 transition-transform duration-500"
+                        className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
                       />
                     </div>
@@ -1090,13 +1106,23 @@ export default function Home() {
                         {/* Top Photographic Image with Badges */}
                         <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
                           {svc.image ? (
-                            <Image
-                              src={svc.image}
-                              alt={svc.name}
-                              fill
-                              className="object-contain group-hover:scale-105 transition-transform duration-500"
-                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                            />
+                            <>
+                              <Image
+                                src={svc.image}
+                                alt=""
+                                aria-hidden="true"
+                                fill
+                                className="object-cover blur-md scale-110 opacity-55"
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                              />
+                              <Image
+                                src={svc.image}
+                                alt={svc.name}
+                                fill
+                                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                              />
+                            </>
                           ) : (
                             <div className="w-full h-full bg-[#0B1F5C] flex items-center justify-center text-white">
                               <Wrench className="w-8 h-8 opacity-40" />
@@ -1104,9 +1130,9 @@ export default function Home() {
                           )}
 
                           {/* Top Badges Overlay */}
-                          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-black/30" />
+                          <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-950/80 via-transparent to-black/30" />
 
-                          <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                          <div className="absolute top-3 left-3 right-3 z-20 flex items-center justify-between gap-2">
                             <span
                               className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-bold backdrop-blur-md shadow-xs ${
                                 svc.serviceType === 'plumbing'
@@ -1128,7 +1154,7 @@ export default function Home() {
                           </div>
 
                           {/* Unit Indicator Pill (Bottom Right of Image) */}
-                          <div className="absolute bottom-2.5 right-3">
+                          <div className="absolute bottom-2.5 right-3 z-20">
                             <span className="text-[11px] font-semibold text-white/95 bg-black/60 px-2 py-0.5 rounded-md backdrop-blur-xs">
                               {svc.unit}
                             </span>
