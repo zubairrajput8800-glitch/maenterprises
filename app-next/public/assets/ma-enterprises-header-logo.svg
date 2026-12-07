@@ -57,8 +57,6 @@
     <!-- Water Droplet (Vibrant Cyan) -->
     <path d="M29 42.5 C26 46.5 24 49 24 51.5 C24 54.5 26.2 56.5 29 56.5 C31.8 56.5 34 54.5 34 51.5 C34 49 32 46.5 29 42.5 Z" fill="url(#cyanGrad)" />
     
-    <!-- Electrical Zap / Spark Icon (Small Gold Accent on top right) -->
-    <path d="M43 8 L46 14 H43 L45 19 L40 13 H43 Z" fill="url(#goldGrad)" filter="url(#goldGlow)" />
   </g>
 
   <!-- 2. BRAND TYPOGRAPHY -->
@@ -87,7 +85,7 @@
       <circle cx="10" cy="9.25" r="3" fill="url(#cyanGrad)" />
       
       <!-- Subtitle Text -->
-      <text x="18" y="12.5" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">PLUMBING &amp; ELECTRICAL CONTRACTOR</text>
+      <text x="18" y="12.5" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">PLUMBING &amp; CIVIL CONTRACTOR</text>
       
       <circle cx="282" cy="9.25" r="2" fill="url(#goldGrad)" />
       

@@ -24,7 +24,7 @@ export default function PhotographicHero() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/assets/hero-plumber-hd.jpg"
-          alt="Professional Plumbing & Electrical Services by MA Enterprises"
+          alt="Professional Plumbing & Civil Services by MA Enterprises"
           fill
           priority
           sizes="100vw"

@@ -5,7 +5,7 @@
  */
 
 export interface WhatsAppEnquiryParams {
-  department: 'Plumbing' | 'Electrical' | string;
+  department: 'Plumbing' | 'Civil' | string;
   serviceName: string;
   price?: string | number | null;
   location?: string | null;

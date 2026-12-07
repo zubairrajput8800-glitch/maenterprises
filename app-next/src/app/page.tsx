@@ -159,7 +159,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 3. DUAL SPECIALIZATION: PLUMBING & ELECTRICAL */}
+      {/* 3. DUAL SPECIALIZATION: PLUMBING & CIVIL WORKS */}
       <section className="max-w-7xl mx-auto px-4 py-16 sm:py-20">
         <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100 text-[#0B1F5C] text-xs font-bold">
@@ -1051,7 +1051,7 @@ export default function Home() {
                               {svc.serviceType === 'plumbing' ? (
                                 <Wrench className="w-3 h-3 text-sky-400" />
                               ) : (
-                                <Zap className="w-3 h-3 text-amber-400" />
+                                <Wrench className="w-3 h-3 text-amber-400" />
                               )}
                               <span className="truncate max-w-[140px]">{svc.category}</span>
                             </span>

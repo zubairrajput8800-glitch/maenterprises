@@ -393,7 +393,7 @@ export default function EnquiryForm({
               rows={3}
               value={scopeDetails}
               onChange={(e) => setScopeDetails(e.target.value)}
-              placeholder="e.g. Hidden pipe seepage in bathroom, tap leakage, new geyser point wiring, or MCB tripping..."
+              placeholder="e.g. Hidden pipe seepage in bathroom, tap leakage, sewer line cleaning, or RCC chamber work..."
               className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-[#1E9BF0] focus:ring-2 focus:ring-[#1E9BF0]/20 transition-all resize-y"
             ></textarea>
           </div>
