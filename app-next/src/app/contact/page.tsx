@@ -22,17 +22,17 @@ export const metadata: Metadata = {
   description:
     'Contact MA Enterprises for plumbing and civil site inspection, transparent 2026 pricing, and certified technician dispatch across Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
   alternates: {
-    canonical: 'https://maenterprises.in/contact',
+    canonical: 'https://maenterprises.vercel.app/contact',
   },
   openGraph: {
     title: 'Contact MA Enterprises | Plumbing & Civil Desk',
     description:
       'Book a certified site inspection across Noida, Greater Noida, Ghaziabad, and Delhi NCR with MA Enterprises.',
-    url: 'https://maenterprises.in/contact',
+    url: 'https://maenterprises.vercel.app/contact',
     siteName: 'MA Enterprises',
     images: [
       {
-        url: '/assets/hero-plumber-hd.jpg',
+        url: '/assets/hero-plumbing-sanitary-hd.png',
         width: 1200,
         height: 800,
         alt: 'Contact MA Enterprises Desk',
@@ -47,7 +47,7 @@ export default function ContactPage() {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
     name: 'Contact MA Enterprises',
-    url: 'https://maenterprises.in/contact',
+    url: 'https://maenterprises.vercel.app/contact',
     description:
       'Direct contact desk and site inspection booking for MA Enterprises across Delhi NCR.',
     mainEntity: {

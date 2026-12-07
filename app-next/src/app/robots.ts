@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://maenterprises.in/sitemap.xml',
+    sitemap: 'https://maenterprises.vercel.app/sitemap.xml',
   };
 }

@@ -57,12 +57,12 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     title,
     description,
     alternates: {
-      canonical: `https://maenterprises.in/services/${service.slug}`,
+      canonical: `https://maenterprises.vercel.app/services/${service.slug}`,
     },
     openGraph: {
       title: `${service.title} in Noida, Ghaziabad & Delhi NCR | MA Enterprises`,
       description,
-      url: `https://maenterprises.in/services/${service.slug}`,
+      url: `https://maenterprises.vercel.app/services/${service.slug}`,
       siteName: 'MA Enterprises',
       images: [
         {
@@ -107,7 +107,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
       '@type': 'HomeAndConstructionBusiness',
       name: companyConfig.name,
       telephone: companyConfig.phone.primary,
-      url: 'https://maenterprises.in',
+      url: 'https://maenterprises.vercel.app',
     },
     areaServed: [
       { '@type': 'City', name: 'Noida' },
@@ -163,19 +163,19 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://maenterprises.in',
+        item: 'https://maenterprises.vercel.app',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://maenterprises.in/#services',
+        item: 'https://maenterprises.vercel.app/#services',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: service.title,
-        item: `https://maenterprises.in/services/${service.slug}`,
+        item: `https://maenterprises.vercel.app/services/${service.slug}`,
       },
     ],
   };

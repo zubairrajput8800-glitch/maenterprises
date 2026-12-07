@@ -5,8 +5,8 @@ import { locationsData } from '../data/locationsData';
 export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://maenterprises.in';
-  const currentDate = new Date('2026-11-21');
+  const baseUrl = 'https://maenterprises.vercel.app';
+  const currentDate = new Date('2026-12-07');
 
   // Root Homepage and Core Brand Pages
   const routes: MetadataRoute.Sitemap = [
@@ -15,6 +15,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/plumbing`,
+      lastModified: currentDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/about`,

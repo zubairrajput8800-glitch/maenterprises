@@ -18,13 +18,13 @@ export const metadata: Metadata = {
   description:
     'Explore verified plumbing and civil pipeline installation standards executed by MA Enterprises across Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
   alternates: {
-    canonical: 'https://maenterprises.in/gallery',
+    canonical: 'https://maenterprises.vercel.app/gallery',
   },
   openGraph: {
     title: 'Work Showcase & Standards | MA Enterprises',
     description:
       'Verified plumbing and civil pipeline craftsmanship standards across Delhi NCR.',
-    url: 'https://maenterprises.in/gallery',
+    url: 'https://maenterprises.vercel.app/gallery',
     siteName: 'MA Enterprises',
     images: [
       {
@@ -43,14 +43,14 @@ export default function GalleryPage() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'MA Enterprises Work Showcase',
-    url: 'https://maenterprises.in/gallery',
+    url: 'https://maenterprises.vercel.app/gallery',
     description:
       'Verified technical plumbing and civil pipeline installation standards across Delhi NCR.',
     publisher: {
       '@type': 'HomeAndConstructionBusiness',
       name: companyConfig.name,
       telephone: companyConfig.phone.primary,
-      url: 'https://maenterprises.in',
+      url: 'https://maenterprises.vercel.app',
     },
   };
 

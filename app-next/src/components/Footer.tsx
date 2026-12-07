@@ -23,9 +23,9 @@ export default function Footer() {
     name: companyConfig.name,
     legalName: companyConfig.legalName,
     telephone: companyConfig.phone.primary,
-    url: 'https://maenterprises.in',
-    logo: 'https://maenterprises.in/assets/logo-wide-header.jpg',
-    image: 'https://maenterprises.in/assets/hero-plumber-hd.jpg',
+    url: 'https://maenterprises.vercel.app',
+    logo: 'https://maenterprises.vercel.app/assets/ma-enterprises-header-logo-clean.png',
+    image: 'https://maenterprises.vercel.app/assets/hero-plumbing-sanitary-hd.png',
     description: 'Professional plumbing engineering and civil contracting services across Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
     address: {
       '@type': 'PostalAddress',

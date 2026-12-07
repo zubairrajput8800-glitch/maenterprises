@@ -7,7 +7,7 @@ export const visitAndInspectionCharges: VisitChargeItem[] = [
     price: '₹1,000',
     description: 'On-site technician visit for general physical site assessment, scope inspection, and preliminary estimation.',
     badge: 'Standard',
-    image: '/assets/hero-plumber-hd.jpg'
+    image: '/assets/hero-plumbing-sanitary-hd.png'
   },
   {
     id: 'visit-plumbing',

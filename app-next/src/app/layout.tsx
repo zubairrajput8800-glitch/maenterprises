@@ -18,29 +18,29 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://maenterprises.in"),
+  metadataBase: new URL("https://maenterprises.vercel.app"),
   alternates: {
     canonical: "/",
   },
   title: {
-    default: "MA Enterprises | Premium Construction, Renovation & Interior Services in Delhi NCR",
+    default: "MA Enterprises | Best Plumber & Civil Pipeline Contractor in Noida, Greater Noida & Ghaziabad",
     template: "%s | MA Enterprises",
   },
   description:
-    "Leading construction company, home renovation contractor, luxury interior designer, and MEP subcontractor serving Noida, Greater Noida, Ghaziabad, and Delhi NCR.",
+    "Trusted plumbing & civil pipeline contractor in Noida, Greater Noida (Begampur), Ghaziabad (Masuri) & Delhi NCR. 48 plumbing services, sewer lines, RCC/brick chambers & 2026 rate list. Call 8800984286.",
   keywords: [
-    "construction company in Noida",
-    "construction company in Ghaziabad",
-    "home renovation in Noida",
-    "home renovation in Ghaziabad",
-    "interior designer in Delhi NCR",
-    "tile installation services",
-    "painting contractor Noida",
-    "plumbing services Delhi NCR",
-    "false ceiling contractor",
-    "waterproofing services Noida",
-    "civil construction Greater Noida",
-    "luxury villa construction Delhi NCR",
+    "plumber in Noida",
+    "plumber in Greater Noida",
+    "plumber in Ghaziabad",
+    "plumber in Masuri",
+    "plumber in Begampur Greater Noida",
+    "plumbing contractor Delhi NCR",
+    "sewer line contractor Greater Noida",
+    "RCC inspection chamber contractor",
+    "brick chamber construction Noida",
+    "CPVC concealed plumbing Noida",
+    "bathroom fitting services Ghaziabad",
+    "plumbing rate list 2026",
   ],
   authors: [{ name: "MA Enterprises" }],
   creator: "MA Enterprises",
@@ -48,26 +48,26 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://maenterprises.in",
+    url: "https://maenterprises.vercel.app",
     siteName: "MA Enterprises",
-    title: "MA Enterprises | Premium Construction, Renovation & Interior Platform",
+    title: "MA Enterprises | Plumbing, Sewer & Civil Pipeline Contractor in Delhi NCR",
     description:
-      "Expert civil construction, complete home renovation, 3D interiors, large slab tile fixing, and MEP engineering across Delhi NCR.",
+      "Certified plumbing engineering, CPVC water supply, bathroom & toilet fittings, sewer lines, and RCC/brick chambers across Noida, Greater Noida, Ghaziabad & Delhi NCR.",
     images: [
       {
-        url: "/assets/about-building-hd.jpg",
-        width: 1200,
-        height: 800,
-        alt: "MA Enterprises Construction & Renovation Subcontractor",
+        url: "/assets/hero-plumbing-sanitary-hd.png",
+        width: 1920,
+        height: 1080,
+        alt: "MA Enterprises Plumbing & Sanitary Ware Services in Delhi NCR",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MA Enterprises | Construction & Renovation Platform",
+    title: "MA Enterprises | Plumber & Civil Pipeline Contractor Delhi NCR",
     description:
-      "Premium construction, luxury renovation, and civil MEP engineering in Delhi NCR.",
-    images: ["/assets/about-building-hd.jpg"],
+      "48 Plumbing & Civil services with standardized 2026 rates across Noida, Greater Noida, Ghaziabad & Delhi NCR.",
+    images: ["/assets/hero-plumbing-sanitary-hd.png"],
   },
   robots: {
     index: true,

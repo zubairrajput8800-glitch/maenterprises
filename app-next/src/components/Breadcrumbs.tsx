@@ -20,13 +20,13 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://maenterprises.in/'
+        item: 'https://maenterprises.vercel.app/'
       },
       ...items.map((item, index) => ({
         '@type': 'ListItem',
         position: index + 2,
         name: item.name,
-        item: `https://maenterprises.in${item.url}`
+        item: `https://maenterprises.vercel.app${item.url}`
       }))
     ]
   };

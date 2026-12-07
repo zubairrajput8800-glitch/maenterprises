@@ -22,17 +22,17 @@ export const metadata: Metadata = {
   description:
     'Learn about MA Enterprises, premier plumbing engineering and civil pipeline contracting specialists based in Begampur, Greater Noida, serving Noida, Ghaziabad, and Delhi NCR.',
   alternates: {
-    canonical: 'https://maenterprises.in/about',
+    canonical: 'https://maenterprises.vercel.app/about',
   },
   openGraph: {
     title: 'About MA Enterprises | Plumbing & Civil Specialists',
     description:
       'Premier commercial and residential plumbing and civil pipeline contracting across Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
-    url: 'https://maenterprises.in/about',
+    url: 'https://maenterprises.vercel.app/about',
     siteName: 'MA Enterprises',
     images: [
       {
-        url: '/assets/hero-plumber-hd.jpg',
+        url: '/assets/hero-plumbing-sanitary-hd.png',
         width: 1200,
         height: 800,
         alt: 'MA Enterprises Plumbing & Civil Engineering',
@@ -49,9 +49,9 @@ export default function AboutPage() {
     name: companyConfig.name,
     legalName: companyConfig.legalName,
     telephone: companyConfig.phone.primary,
-    url: 'https://maenterprises.in',
-    logo: 'https://maenterprises.in/assets/ma-enterprises-round-logo.png',
-    image: 'https://maenterprises.in/assets/hero-plumber-hd.jpg',
+    url: 'https://maenterprises.vercel.app',
+    logo: 'https://maenterprises.vercel.app/assets/ma-enterprises-round-logo.png',
+    image: 'https://maenterprises.vercel.app/assets/hero-plumbing-sanitary-hd.png',
     description:
       'Professional plumbing and civil contracting services across Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
     address: {
@@ -87,7 +87,7 @@ export default function AboutPage() {
       <section className="relative bg-[#071333] text-white py-16 sm:py-24 px-4 overflow-hidden border-b border-blue-900/60">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/assets/hero-plumber-hd.jpg"
+            src="/assets/hero-plumbing-sanitary-hd.png"
             alt="MA Enterprises Plumbing & Civil Engineering"
             fill
             priority

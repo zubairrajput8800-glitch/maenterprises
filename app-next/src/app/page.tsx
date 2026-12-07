@@ -109,13 +109,40 @@ export default function Home() {
     }
   ];
 
+  const localFaqs = [
+    {
+      q: 'What are the plumber visit charges in Noida, Greater Noida, and Ghaziabad?',
+      a: 'Standard site visit and plumbing inspection starts from ₹1,000 in Greater Noida, Noida, Ghaziabad (Masuri), and Delhi NCR. Emergency breakdown visits are ₹3,000. Inspection fees remain separate from final material or labour bills.'
+    },
+    {
+      q: 'Which local areas does MA Enterprises cover?',
+      a: 'We are headquartered in Begampur, Greater Noida (201306) with an operational hub in Masuri, Ghaziabad, and serve Noida, Noida Extension, Greater Noida West, Indirapuram, Crossings Republik, and Delhi NCR.'
+    },
+    {
+      q: 'Do you handle external sewer line laying, drain trenches, and RCC/brick chambers?',
+      a: 'Yes. We execute turnkey civil plumbing contracts including underground SWR sewer lines, storm drain pipelines, brick masonry chambers, and heavy-duty RCC inspection chambers with standardized 2026 contractor rates.'
+    },
+    {
+      q: 'Do you perform pressure testing on concealed CPVC bathroom pipelines?',
+      a: 'Yes. Every concealed CPVC hot and cold water pipeline undergoes hydrostatic pressure testing before wall plastering and tiling to prevent hidden seepage.'
+    },
+    {
+      q: 'How can I book a plumber or get an exact quotation?',
+      a: 'You can call or WhatsApp 8800984286 directly from any service card on this page to share your site location and receive an itemized 2026 rate estimate.'
+    }
+  ];
+
   const websiteJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'HomeAndConstructionBusiness',
+    '@type': ['Plumber', 'HomeAndConstructionBusiness'],
     name: 'MA Enterprises',
-    url: 'https://maenterprises.in',
-    telephone: companyConfig.phone.primary,
-    description: 'Premier plumbing engineering and civil contracting platform serving Noida, Greater Noida, Ghaziabad, and Delhi NCR.',
+    url: 'https://maenterprises.vercel.app',
+    logo: 'https://maenterprises.vercel.app/assets/ma-enterprises-header-logo-clean.png',
+    image: 'https://maenterprises.vercel.app/assets/hero-plumbing-sanitary-hd.png',
+    telephone: '+91-8800984286',
+    priceRange: '₹150 - ₹45,000',
+    description:
+      'Certified plumbing engineering and civil sewer pipeline contracting in Begampur (Greater Noida), Masuri (Ghaziabad), Noida, and Delhi NCR with standardized 2026 rates.',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'Begampur',
@@ -124,7 +151,42 @@ export default function Home() {
       postalCode: '201306',
       addressCountry: 'IN'
     },
-    areaServed: ['Noida', 'Greater Noida', 'Ghaziabad', 'Delhi NCR']
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: 28.4744,
+      longitude: 77.504
+    },
+    openingHoursSpecification: [
+      {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '08:00',
+        closes: '21:00'
+      }
+    ],
+    areaServed: [
+      'Noida',
+      'Greater Noida',
+      'Begampur',
+      'Noida Extension',
+      'Ghaziabad',
+      'Masuri',
+      'Indirapuram',
+      'Delhi NCR'
+    ]
+  };
+
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: localFaqs.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.a
+      }
+    }))
   };
 
   return (
@@ -132,6 +194,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       {/* 1. HERO SECTION */}
@@ -1452,8 +1518,28 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 10. ENQUIRY & QUOTE FORM */}
-      <section id="quote-form" className="max-w-5xl mx-auto px-4 py-16 sm:py-20">
+      {/* 10. LOCAL SEO & AEO FREQUENTLY ASKED QUESTIONS */}
+      <section className="max-w-5xl mx-auto px-4 pt-16 pb-4">
+        <div className="text-center max-w-2xl mx-auto space-y-2 mb-8">
+          <span className="px-3 py-1 rounded-full bg-blue-50 text-[#0B1F5C] text-xs font-bold border border-blue-100">
+            LOCAL PLUMBING &amp; CIVIL FAQs
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+            Frequently Asked Questions Across Delhi NCR
+          </h2>
+        </div>
+        <div className="space-y-3">
+          {localFaqs.map((faq) => (
+            <div key={faq.q} className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs space-y-1.5">
+              <h3 className="font-bold text-sm sm:text-base text-slate-900">{faq.q}</h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* 11. ENQUIRY & QUOTE FORM */}
+      <section id="quote-form" className="max-w-5xl mx-auto px-4 py-12 sm:py-16">
         <EnquiryForm />
       </section>
     </div>

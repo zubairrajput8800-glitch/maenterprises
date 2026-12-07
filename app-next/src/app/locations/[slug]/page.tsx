@@ -53,16 +53,16 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
     title,
     description,
     alternates: {
-      canonical: `https://maenterprises.in/locations/${location.slug}`,
+      canonical: `https://maenterprises.vercel.app/locations/${location.slug}`,
     },
     openGraph: {
       title: `Plumbing & Civil Services in ${location.city} | MA Enterprises`,
       description,
-      url: `https://maenterprises.in/locations/${location.slug}`,
+      url: `https://maenterprises.vercel.app/locations/${location.slug}`,
       siteName: 'MA Enterprises',
       images: [
         {
-          url: 'https://maenterprises.in/assets/about-building-hd.jpg',
+          url: 'https://maenterprises.vercel.app/assets/about-building-hd.jpg',
           width: 1200,
           height: 630,
           alt: `MA Enterprises ${location.city}`,
@@ -74,7 +74,7 @@ export async function generateMetadata({ params }: LocationPageProps): Promise<M
       card: 'summary_large_image',
       title,
       description,
-      images: ['https://maenterprises.in/assets/about-building-hd.jpg'],
+      images: ['https://maenterprises.vercel.app/assets/about-building-hd.jpg'],
     },
   };
 }
@@ -95,7 +95,7 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
     '@type': 'HomeAndConstructionBusiness',
     name: `${companyConfig.name} - ${location.city} Hub`,
     telephone: companyConfig.phone.primary,
-    url: `https://maenterprises.in/locations/${location.slug}`,
+    url: `https://maenterprises.vercel.app/locations/${location.slug}`,
     description: location.description,
     areaServed: {
       '@type': 'City',
@@ -136,19 +136,19 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://maenterprises.in',
+        item: 'https://maenterprises.vercel.app',
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Locations',
-        item: 'https://maenterprises.in/#locations',
+        item: 'https://maenterprises.vercel.app/#locations',
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: location.city,
-        item: `https://maenterprises.in/locations/${location.slug}`,
+        item: `https://maenterprises.vercel.app/locations/${location.slug}`,
       },
     ],
   };
