@@ -71,7 +71,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Point',
     category: 'Plumbing Work',
     description: 'Hot & cold CPVC/UPVC water supply point installation with pressure-tested concealment in wall chase.',
-    image: '/assets/contractor-plumbing-work.jpg',
+    image: '/assets/real-plumbing-point.jpg',
     badge: 'Standard'
   },
   {
@@ -81,7 +81,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Bath',
     category: 'Plumbing Work',
     description: 'Complete turnkey bathroom plumbing including sanitaryware, concealed diverters, WC cistern & drainage trap.',
-    image: '/assets/luxury-bathroom-suite.jpg',
+    image: '/assets/real-bathroom-premium.jpg',
     badge: 'Turnkey'
   },
   {
@@ -91,7 +91,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Meter',
     category: 'Sewer Line Work',
     description: 'Underground heavy-duty SWR sewer main line laying in excavated trench with standard gradient leveling.',
-    image: '/assets/contractor-sewer-line.jpg',
+    image: '/assets/civil-sewer-pipeline-contracting.jpg',
     badge: 'Underground'
   },
   {
@@ -101,7 +101,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Meter',
     category: 'Drain Line Work',
     description: 'Storm water, surface runoff and grey water drain pipeline laying with watertight joint connections.',
-    image: '/assets/contractor-drain-line.jpg',
+    image: '/assets/real-drain-line.jpg',
     badge: 'Drainage'
   },
   {
@@ -111,7 +111,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Meter',
     category: 'Water Pipeline Work',
     description: 'Main incoming and distribution water supply pipeline laying in trench with hydrostatic pressure testing.',
-    image: '/assets/contractor-water-pipeline.jpg',
+    image: '/assets/real-water-pipeline.jpg',
     badge: 'Water Supply'
   },
   {
@@ -121,7 +121,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per No.',
     category: 'Brick Chamber Work',
     description: 'First-class red brick masonry inspection chamber with smooth cement plaster, benching, and cast iron / SFRC cover frame.',
-    image: '/assets/contractor-brick-chamber.jpg',
+    image: '/assets/real-brick-chamber.jpg',
     badge: 'Masonry'
   },
   {
@@ -131,7 +131,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per No.',
     category: 'RCC Chamber Work',
     description: 'Reinforced cement concrete (RCC) heavy-duty inspection manhole chamber, cast-in-situ or precast with heavy traffic load rating.',
-    image: '/assets/contractor-rcc-chamber.jpg',
+    image: '/assets/real-rcc-chamber.jpg',
     badge: 'Heavy Duty'
   }
 ];
@@ -191,7 +191,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹700 – 1,200',
     unit: 'Per Point',
     description: 'Hot & cold CPVC/UPVC water supply point installation with pressure-tested concealment in wall chase.',
-    image: '/assets/contractor-plumbing-work.jpg'
+    image: '/assets/real-plumbing-point.jpg'
   },
   {
     id: 'civil-sewer-line',
@@ -202,7 +202,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹350 – 650',
     unit: 'Per Meter',
     description: 'Underground heavy-duty SWR sewer main line laying in excavated trench with standard gradient leveling.',
-    image: '/assets/contractor-sewer-line.jpg'
+    image: '/assets/civil-sewer-pipeline-contracting.jpg'
   },
   {
     id: 'civil-drain-line',
@@ -213,7 +213,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹350 – 650',
     unit: 'Per Meter',
     description: 'Storm water, surface runoff and grey water drain pipeline laying with watertight joint connections.',
-    image: '/assets/contractor-drain-line.jpg'
+    image: '/assets/real-drain-line.jpg'
   },
   {
     id: 'civil-water-pipeline',
@@ -224,7 +224,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹250 – 450',
     unit: 'Per Meter',
     description: 'Main incoming and distribution water supply pipeline laying in trench with hydrostatic pressure testing.',
-    image: '/assets/contractor-water-pipeline.jpg'
+    image: '/assets/real-water-pipeline.jpg'
   },
   {
     id: 'civil-brick-chamber',
@@ -235,7 +235,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹5,000 – 9,000',
     unit: 'Per No.',
     description: 'First-class red brick masonry inspection chamber with smooth cement plaster, benching, and cover frame.',
-    image: '/assets/contractor-brick-chamber.jpg'
+    image: '/assets/real-brick-chamber.jpg'
   },
   {
     id: 'civil-rcc-chamber',
@@ -246,7 +246,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹7,000 – 12,000',
     unit: 'Per No.',
     description: 'Precast or cast-in-situ reinforced cement concrete inspection chamber engineered for heavy traffic.',
-    image: '/assets/contractor-rcc-chamber.jpg'
+    image: '/assets/real-rcc-chamber.jpg'
   },
   {
     id: 'civil-bathroom-turnkey',
@@ -257,7 +257,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹15,000 – 25,000',
     unit: 'Per Bath',
     description: 'Complete turnkey bathroom plumbing including sanitaryware, concealed diverters, WC cistern & drainage trap.',
-    image: '/assets/luxury-bathroom-suite.jpg'
+    image: '/assets/real-bathroom-premium.jpg'
   },
   {
     id: 'plumb-bath-sada',
@@ -268,7 +268,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹8,000',
     unit: 'starting price',
     description: 'Standard bathroom sanitaryware and tap installation including bib cocks, angle valves, shower rose, and waste couplings.',
-    image: '/assets/hd-sanitary-fittings.jpg'
+    image: '/assets/real-bathroom-sada.jpg'
   },
   {
     id: 'plumb-bath-premium',
@@ -279,7 +279,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹12,000',
     unit: 'starting price',
     description: 'Luxury bathroom fixture installation for branded concealed diverters, thermostatic mixers, rain showers, and designer counters.',
-    image: '/assets/luxury-bathroom-suite.jpg'
+    image: '/assets/real-bathroom-premium.jpg'
   },
   {
     id: 'plumb-cpvc-concealed-bath',
@@ -290,7 +290,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹9,000',
     unit: 'starting price',
     description: 'Complete concealed CPVC pipeline routing within wall chases for hot and cold water points, including hydrostatic pressure testing.',
-    image: '/assets/hd-plumbing-pipes.jpg'
+    image: '/assets/real-bathroom-concealed.jpg'
   },
   {
     id: 'plumb-shower-install',
@@ -301,7 +301,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Ceiling or wall-mounted shower arm, showerhead, and flange mounting with leak-proof Teflon thread sealing.',
-    image: '/assets/hd-shower-diverter-clean.jpg'
+    image: '/assets/real-shower-install.jpg'
   },
   {
     id: 'plumb-wall-mixer',
@@ -312,7 +312,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,000',
     unit: 'starting price',
     description: 'Dual hot-cold wall mixer mounting with precision center-to-center brass crank alignment and flange fitting.',
-    image: '/assets/hd-shower-diverter-clean.jpg'
+    image: '/assets/real-diverter-mixer.jpg'
   },
   {
     id: 'plumb-diverter-2in1',
@@ -323,7 +323,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,500',
     unit: 'starting price',
     description: 'Concealed 2-in-1 diverter valve installation controlling overhead shower and spout output from a single cartridge.',
-    image: '/assets/hd-shower-diverter-clean.jpg'
+    image: '/assets/real-diverter-mixer.jpg'
   },
   {
     id: 'plumb-diverter-3in1',
@@ -334,7 +334,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,800',
     unit: 'starting price',
     description: 'Concealed 3-way diverter valve setup routing flow across overhead shower, hand shower, and bath tub/bucket spout.',
-    image: '/assets/diverter-3in1-installation.jpg'
+    image: '/assets/real-diverter-mixer.jpg'
   },
   {
     id: 'plumb-diverter-4in1',
@@ -345,7 +345,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,000',
     unit: 'starting price',
     description: 'High-end multi-function thermostatic diverter body installation for luxury shower panels and body jets.',
-    image: '/assets/hd-shower-diverter-clean.jpg'
+    image: '/assets/real-diverter-mixer.jpg'
   },
   {
     id: 'plumb-hand-shower',
@@ -356,7 +356,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹600',
     unit: 'starting price',
     description: 'Wall bracket mounting, flexible chrome hose connection, and water flow test for hand shower wand.',
-    image: '/assets/hd-sanitary-fittings.jpg'
+    image: '/assets/real-shower-install.jpg'
   },
   {
     id: 'plumb-health-faucet',
@@ -367,7 +367,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Bidet spray wall hook mounting, stainless steel braided hose hookup to angle valve, and trigger leak testing.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-health-faucet.jpg'
   },
   {
     id: 'plumb-geyser-install',
@@ -378,7 +378,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,000',
     unit: 'starting price',
     description: 'Heavy anchor bolt wall mounting for 10L–25L storage or instant water heaters, inlet/outlet hookup, and safety valve fitting.',
-    image: '/assets/hd-solar-hotwater.jpg'
+    image: '/assets/real-geyser-install.jpg'
   },
   {
     id: 'plumb-geyser-conn',
@@ -389,7 +389,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,500',
     unit: 'starting price',
     description: 'Connection of braided stainless steel connection pipes from geyser to concealed CPVC hot and cold wall ports.',
-    image: '/assets/hd-solar-hotwater.jpg'
+    image: '/assets/real-geyser-install.jpg'
   },
   {
     id: 'plumb-angle-valve',
@@ -400,7 +400,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹300',
     unit: 'starting price',
     description: 'Quarter-turn chrome brass angle cock mounting for wash basins, geysers, and flush tanks with wall flanges.',
-    image: '/assets/hd-sanitary-fittings.jpg'
+    image: '/assets/real-bathroom-sada.jpg'
   },
   {
     id: 'plumb-western-wc',
@@ -411,7 +411,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,000',
     unit: 'starting price',
     description: 'Floor-mounted European water closet (EWC) alignment, wax ring/gasket seating, floor bolting, and silicone sealing.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-western-wc.jpg'
   },
   {
     id: 'plumb-wallhung-wc',
@@ -422,7 +422,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹3,000',
     unit: 'starting price',
     description: 'Mounting wall-hung toilet pan on concealed chair bracket, waste pipe gasket fitting, and weight-bearing torque check.',
-    image: '/assets/wall-hung-wc-installation.jpg'
+    image: '/assets/real-wall-hung-wc.jpg'
   },
   {
     id: 'plumb-indian-wc',
@@ -433,7 +433,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,800',
     unit: 'starting price',
     description: 'Traditional Orissa pan / squatting pan leveling, P-trap connection, bedding cement mortar base, and joint sealing.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-indian-wc.jpg'
   },
   {
     id: 'plumb-flush-tank',
@@ -444,7 +444,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,200',
     unit: 'starting price',
     description: 'External PVC dual-flush cistern mounting, inlet siphon valve adjustment, and overflow level calibration.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-flush-tank.jpg'
   },
   {
     id: 'plumb-flush-plate',
@@ -455,7 +455,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Concealed cistern actuator plate calibration, pneumatic rod engagement, and front trim plate click-fit mounting.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-flush-tank.jpg'
   },
   {
     id: 'plumb-jet-spray',
@@ -466,7 +466,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Toilet seat-mounted bidet jet nozzle positioning, internal angle cock connection, and spray pressure adjustment.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-health-faucet.jpg'
   },
   {
     id: 'plumb-toilet-accessories',
@@ -477,7 +477,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,500',
     unit: 'starting price',
     description: 'Precision drilling and mounting of towel rod, soap dish, toilet paper holder, robe hook, and glass shelf set.',
-    image: '/assets/hd-sanitary-fittings.jpg'
+    image: '/assets/real-western-wc.jpg'
   },
   {
     id: 'plumb-kitchen-sink',
@@ -488,7 +488,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,000',
     unit: 'starting price',
     description: 'Stainless steel or quartz sink mounting into granite countertop, silicone water-tight sealing, and bracket anchoring.',
-    image: '/assets/hd-kitchen-sink.jpg'
+    image: '/assets/real-kitchen-sink.jpg'
   },
   {
     id: 'plumb-sink-mixer',
@@ -499,7 +499,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Table-mounted or wall-mounted 360-degree swivel spout sink mixer installation with hot and cold braided connections.',
-    image: '/assets/hd-kitchen-sink.jpg'
+    image: '/assets/real-kitchen-mixer.jpg'
   },
   {
     id: 'plumb-sink-cock',
@@ -510,7 +510,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹600',
     unit: 'starting price',
     description: 'Single-lever swan neck or bib-type kitchen tap installation with Teflon seating and aerator flow check.',
-    image: '/assets/hd-kitchen-sink.jpg'
+    image: '/assets/real-kitchen-mixer.jpg'
   },
   {
     id: 'plumb-bottle-trap',
@@ -521,7 +521,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Odor-sealed brass or PVC bottle trap assembly connecting sink/basin waste coupling to drainage wall outlet.',
-    image: '/assets/hd-wash-basin.jpg'
+    image: '/assets/real-bottle-trap.jpg'
   },
   {
     id: 'plumb-kitchen-drain',
@@ -532,7 +532,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹1,000',
     unit: 'starting price',
     description: 'Rigid 40mm/50mm PVC waste line routing from sink waste bowl into floor drain or kitchen vertical stack.',
-    image: '/assets/hd-kitchen-sink.jpg'
+    image: '/assets/real-kitchen-sink.jpg'
   },
   {
     id: 'plumb-ro-conn',
@@ -543,7 +543,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Feed-water diverter valve tapping from inlet line, 1/4-inch push-fit tubing, and drain line clamp hookup for RO purifier.',
-    image: '/assets/hd-ro-filtration.jpg'
+    image: '/assets/real-ro-install.jpg'
   },
   {
     id: 'plumb-washing-conn',
@@ -554,7 +554,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹800',
     unit: 'starting price',
     description: 'Dedicated washing machine tap bib installation, inlet pressure hose coupling, and drain pipe trap insertion.',
-    image: '/assets/hd-pipe-repair.jpg'
+    image: '/assets/real-washing-machine.jpg'
   },
   {
     id: 'plumb-cpvc-concealed-work',
@@ -565,7 +565,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹9,000',
     unit: 'starting price',
     description: 'Wall groove chasing, CPVC SDR 11 pipe cutting, solvent welding, clamping, and complete mortar plastering.',
-    image: '/assets/hd-water-supply.jpg'
+    image: '/assets/real-bathroom-concealed.jpg'
   },
   {
     id: 'plumb-cpvc-kitchen',
@@ -576,7 +576,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹4,000',
     unit: 'starting price',
     description: 'Dedicated cold and hot water line routing for kitchen sink, geyser point, and water purifier supply.',
-    image: '/assets/hd-plumbing-pipes.jpg'
+    image: '/assets/real-bathroom-concealed.jpg'
   },
   {
     id: 'plumb-cpvc-main-supply',
@@ -587,7 +587,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹150',
     unit: 'Running Ft.',
     description: 'High-capacity main header line laying (1-inch to 1.5-inch CPVC) from terrace tank down to flat manifold valves.',
-    image: '/assets/hd-pressure-test.jpg'
+    image: '/assets/real-pressure-test.jpg'
   },
   {
     id: 'plumb-cpvc-hot-water',
@@ -598,7 +598,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹150',
     unit: 'Running Ft.',
     description: 'Thermal-expansion grade CPVC hot water pipeline routing from geyser outlet to shower and basin mixers.',
-    image: '/assets/hd-water-supply.jpg'
+    image: '/assets/real-bathroom-concealed.jpg'
   },
   {
     id: 'plumb-water-tank-conn',
@@ -609,7 +609,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,000',
     unit: 'starting price',
     description: 'Tank nipple fitting, ball valve installation, air-release vent pipe, overflow line, and bottom washout drain setup.',
-    image: '/assets/hd-water-tank.jpg'
+    image: '/assets/real-water-tank.jpg'
   },
   {
     id: 'plumb-motor-pipeline',
@@ -620,7 +620,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹2,500',
     unit: 'starting price',
     description: 'Suction and delivery line connection for submersible or mono-block booster pump with non-return valve (NRV).',
-    image: '/assets/hd-sump-pump.jpg'
+    image: '/assets/real-water-pump.jpg'
   },
   {
     id: 'plumb-valve-install',
@@ -631,7 +631,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Full-bore brass or CPVC ball valve installation for branch isolation, maintenance shutoff, and flow control.',
-    image: '/assets/hd-leak-repair.jpg'
+    image: '/assets/real-brass-valve.jpg'
   },
   {
     id: 'plumb-drainage-110mm',
@@ -642,7 +642,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹100',
     unit: 'Running Ft.',
     description: 'Heavy-duty 110mm SWR PVC soil waste pipe laying with rubber ring socket joints and galvanized wall bracket clamping.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-pvc-drainage.jpg'
   },
   {
     id: 'plumb-drainage-75mm',
@@ -653,7 +653,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹80',
     unit: 'Running Ft.',
     description: '75mm PVC waste water drainage pipe laying for bathroom floor wastes, wash basins, and kitchen sink stacks.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-pvc-drainage.jpg'
   },
   {
     id: 'plumb-drainage-50mm',
@@ -664,7 +664,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹60',
     unit: 'Running Ft.',
     description: '50mm PVC secondary branch pipe routing for sink drains, bathtub outlets, and washing machine waste points.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-pvc-drainage.jpg'
   },
   {
     id: 'plumb-drainage-40mm',
@@ -675,7 +675,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹50',
     unit: 'Running Ft.',
     description: '40mm compact PVC waste pipe connection for countertop wash basin wastes and air conditioner condensate drains.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-pvc-drainage.jpg'
   },
   {
     id: 'plumb-floor-trap',
@@ -686,7 +686,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Multi-inlet floor trap installation with water-seal barrier to prevent sewer gases and pest entry into bathrooms.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-floor-trap.jpg'
   },
   {
     id: 'plumb-nahani-trap',
@@ -697,7 +697,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Self-cleansing deep water-seal nahani trap embedding with stainless steel grating for shower and bathroom floors.',
-    image: '/assets/hd-drainage-sewer.jpg'
+    image: '/assets/real-floor-trap.jpg'
   },
   {
     id: 'plumb-basin-waste',
@@ -708,7 +708,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹500',
     unit: 'starting price',
     description: 'Pop-up or click-clack brass waste coupling mounting into basin, washer sealing, and PVC flexible extension connection.',
-    image: '/assets/hd-wash-basin-luxury.jpg'
+    image: '/assets/real-wash-basin.jpg'
   },
   {
     id: 'plumb-rainwater-pipe',
@@ -719,7 +719,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹80',
     unit: 'Running Ft.',
     description: 'UV-resistant PVC rainwater downspout installation with leaf guards, balloon grates, and secure masonry holdfasts.',
-    image: '/assets/hd-rainwater.jpg'
+    image: '/assets/real-rainwater-pipe.jpg'
   },
   {
     id: 'plumb-pkg-bathroom',
@@ -730,7 +730,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹15,000',
     unit: 'starting price',
     description: 'Turnkey bathroom plumbing overhaul including CPVC hot-cold lines, drainage lines, diverter, WC, basin, and all fittings.',
-    image: '/assets/luxury-bathroom-suite.jpg'
+    image: '/assets/real-bathroom-premium.jpg'
   },
   {
     id: 'plumb-pkg-toilet',
@@ -741,7 +741,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹8,000',
     unit: 'starting price',
     description: 'Complete toilet pipeline installation including Western/Indian commode mounting, cistern connection, and jet spray line.',
-    image: '/assets/hd-toilet-flush.jpg'
+    image: '/assets/real-indian-wc.jpg'
   },
   {
     id: 'plumb-pkg-kitchen',
@@ -752,7 +752,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹7,000',
     unit: 'starting price',
     description: 'Comprehensive kitchen plumbing: sink fitting, hot-cold mixer piping, RO supply line, and grease-resistant waste line.',
-    image: '/assets/hd-kitchen-sink.jpg'
+    image: '/assets/real-kitchen-sink.jpg'
   },
   {
     id: 'plumb-pkg-2bhk',
@@ -763,7 +763,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹45,000',
     unit: 'starting price',
     description: 'End-to-end 2 BHK flat plumbing: 2 bathrooms, 1 kitchen, balcony washing points, main line header, and pressure testing.',
-    image: '/assets/complete-2bhk-plumbing-package.jpg'
+    image: '/assets/real-flat-plumbing.jpg'
   },
   {
     id: 'plumb-pkg-3bhk',
@@ -774,7 +774,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹60,000',
     unit: 'starting price',
     description: 'Turnkey 3 BHK plumbing execution: 3 full bathrooms, modular kitchen line, utility balcony, and individual isolation valves.',
-    image: '/assets/hd-building-plumbing.jpg'
+    image: '/assets/real-flat-plumbing.jpg'
   },
   {
     id: 'plumb-pkg-4bhk',
@@ -785,7 +785,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹80,000',
     unit: 'starting price',
     description: 'Complete luxury 4 BHK plumbing contracting: 4 bathrooms, powder room, kitchen, servant toilet, and dual terrace lines.',
-    image: '/assets/hd-labour-material.jpg'
+    image: '/assets/real-flat-plumbing.jpg'
   }
 ];
 
