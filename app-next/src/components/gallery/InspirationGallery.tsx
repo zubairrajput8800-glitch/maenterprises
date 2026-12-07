@@ -120,21 +120,13 @@ export default function InspirationGallery() {
             key={item.id}
             className="group bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
           >
-            <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
-              <Image
-                src={item.image}
-                alt=""
-                aria-hidden="true"
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                className="object-cover blur-md scale-110 opacity-55"
-              />
+            <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
               <Image
                 src={item.image}
                 alt={item.title}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80" />
               <div className="absolute top-3 left-3 z-20">

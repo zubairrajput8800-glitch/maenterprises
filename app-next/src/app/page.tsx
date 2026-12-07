@@ -243,20 +243,12 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Card 1: Plumbing */}
           <div className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
-            <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
-              <Image
-                src="/assets/plumbing-sanitary-solutions-hd.jpg"
-                alt=""
-                aria-hidden="true"
-                fill
-                className="object-cover blur-md scale-110 opacity-60"
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
+            <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
               <Image
                 src="/assets/plumbing-sanitary-solutions-hd.jpg"
                 alt="Plumbing & Sanitary Solutions - Concealed CPVC, Bathroom Fittings, Wall-Hung WC & PVC Drainage"
                 fill
-                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
@@ -328,20 +320,12 @@ export default function Home() {
 
           {/* Card 2: Civil & Pipeline Contracting */}
           <div className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
-            <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
-              <Image
-                src="/assets/civil-sewer-pipeline-contracting-hd.jpg"
-                alt=""
-                aria-hidden="true"
-                fill
-                className="object-cover blur-md scale-110 opacity-60"
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
+            <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
               <Image
                 src="/assets/civil-sewer-pipeline-contracting-hd.jpg"
                 alt="Civil, Sewer & Pipeline Contracting - External Sewer Lines, Drain Networks, RCC Chambers & Main Water Pipelines"
                 fill
-                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
@@ -446,20 +430,12 @@ export default function Home() {
                 key={svc.id}
                 className="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:border-[#1E9BF0]/60 hover:shadow-lg transition-all flex flex-col justify-between group"
               >
-                <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
-                  <Image
-                    src={svc.image}
-                    alt=""
-                    aria-hidden="true"
-                    fill
-                    className="object-cover blur-md scale-110 opacity-55"
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
-                  />
+                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
                   <Image
                     src={svc.image}
                     alt={svc.name}
                     fill
-                    className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-300"
+                    className="object-cover object-center group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   />
                   <div className="absolute top-3 left-3 z-20">
@@ -564,20 +540,12 @@ export default function Home() {
                   className="group bg-white rounded-2xl overflow-hidden border border-slate-200 hover:border-[#1E9BF0] shadow-xs hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
-                      <Image
-                        src={svc.image}
-                        alt=""
-                        aria-hidden="true"
-                        fill
-                        className="object-cover blur-md scale-110 opacity-55"
-                        sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
-                      />
+                    <div className="relative aspect-video w-full bg-slate-900 overflow-hidden">
                       <Image
                         src={svc.image}
                         alt={svc.title}
                         fill
-                        className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 15vw"
                       />
                     </div>
@@ -1148,25 +1116,15 @@ export default function Home() {
                     >
                       <div>
                         {/* Top Photographic Image with Badges */}
-                        <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
+                        <div className="relative aspect-video w-full bg-slate-900 overflow-hidden">
                           {svc.image ? (
-                            <>
-                              <Image
-                                src={svc.image}
-                                alt=""
-                                aria-hidden="true"
-                                fill
-                                className="object-cover blur-md scale-110 opacity-55"
-                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                              />
-                              <Image
-                                src={svc.image}
-                                alt={svc.name}
-                                fill
-                                className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
-                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-                              />
-                            </>
+                            <Image
+                              src={svc.image}
+                              alt={svc.name}
+                              fill
+                              className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                            />
                           ) : (
                             <div className="w-full h-full bg-[#0B1F5C] flex items-center justify-center text-white">
                               <Wrench className="w-8 h-8 opacity-40" />
@@ -1412,20 +1370,12 @@ export default function Home() {
               <div>
                 {/* Top Photographic Image */}
                 {visit.image && (
-                  <div className="relative aspect-video w-full bg-slate-950 overflow-hidden">
-                    <Image
-                      src={visit.image}
-                      alt=""
-                      aria-hidden="true"
-                      fill
-                      className="object-cover blur-md scale-110 opacity-55"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                    />
+                  <div className="relative aspect-video w-full bg-slate-900 overflow-hidden">
                     <Image
                       src={visit.image}
                       alt={visit.title}
                       fill
-                      className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
+                      className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                     />
                     <div className="absolute inset-0 z-20 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent" />
