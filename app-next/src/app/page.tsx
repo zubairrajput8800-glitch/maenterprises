@@ -245,7 +245,7 @@ export default function Home() {
           <div className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
             <div className="relative aspect-video w-full overflow-hidden bg-slate-950">
               <Image
-                src="/assets/hd-plumbing-pipes.jpg"
+                src="/assets/plumbing-sanitary-solutions-hd.jpg"
                 alt=""
                 aria-hidden="true"
                 fill
@@ -253,8 +253,8 @@ export default function Home() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <Image
-                src="/assets/hd-plumbing-pipes.jpg"
-                alt="Plumbing & Sanitary Solutions"
+                src="/assets/plumbing-sanitary-solutions-hd.jpg"
+                alt="Plumbing & Sanitary Solutions - Concealed CPVC, Bathroom Fittings, Wall-Hung WC & PVC Drainage"
                 fill
                 className="relative z-10 object-contain group-hover:scale-105 transition-transform duration-500"
                 sizes="(max-width: 768px) 100vw, 50vw"
