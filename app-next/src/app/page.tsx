@@ -253,10 +253,10 @@ export default function Home() {
           <div className="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col justify-between group">
             <div className="relative h-52 w-full overflow-hidden bg-slate-900">
               <Image
-                src="/assets/hd-drainage-sewer.jpg"
-                alt="Civil & Pipeline Contracting"
+                src="/assets/civil-sewer-pipeline-contracting.jpg"
+                alt="Civil, Sewer & Pipeline Contracting"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
+                className="object-cover object-[center_45%] group-hover:scale-105 transition-transform duration-500 opacity-90"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-transparent" />
