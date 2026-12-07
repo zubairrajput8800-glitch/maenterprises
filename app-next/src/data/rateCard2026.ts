@@ -268,7 +268,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹8,000',
     unit: 'starting price',
     description: 'Standard bathroom sanitaryware and tap installation including bib cocks, angle valves, shower rose, and waste couplings.',
-    image: '/assets/real-bathroom-sada.jpg'
+    image: '/assets/bathroom-sada-fitting-hd.jpg'
   },
   {
     id: 'plumb-bath-premium',
