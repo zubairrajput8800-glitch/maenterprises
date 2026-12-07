@@ -71,7 +71,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Point',
     category: 'Plumbing Work',
     description: 'Hot & cold CPVC/UPVC water supply point installation with pressure-tested concealment in wall chase.',
-    image: '/assets/real-plumbing-point.jpg',
+    image: '/assets/plumbing-point-installation-hd.jpg',
     badge: 'Standard'
   },
   {
@@ -191,7 +191,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹700 – 1,200',
     unit: 'Per Point',
     description: 'Hot & cold CPVC/UPVC water supply point installation with pressure-tested concealment in wall chase.',
-    image: '/assets/real-plumbing-point.jpg'
+    image: '/assets/plumbing-point-installation-hd.jpg'
   },
   {
     id: 'civil-sewer-line',
