@@ -252,8 +252,11 @@ export default function AboutPage() {
             </a>
             <a
               href={getWhatsAppEnquiryUrl({
-                department: 'General Enquiry',
-                serviceName: 'Plumbing & Civil Consultation'
+                section: 'About Us Page — Consultation',
+                department: 'Plumbing & Civil',
+                serviceName: 'Plumbing & Civil Consultation',
+                location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                details: 'Certified plumbing engineering, pressure-tested CPVC piping, sanitary ware & civil contracting.'
               })}
               target="_blank"
               rel="noopener noreferrer"

@@ -119,8 +119,13 @@ export default function GalleryPage() {
             </Link>
             <a
               href={getWhatsAppEnquiryUrl({
-                department: 'General Enquiry',
-                serviceName: 'Site Inspection & Engineering Assessment'
+                section: 'Work Showcase & Standards Gallery',
+                department: 'Plumbing & Civil',
+                serviceName: 'Site Inspection & Engineering Assessment',
+                price: '₹1,500',
+                unit: 'standard plumbing inspection',
+                location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                details: 'Hydrostatic pressure testing, concealed CPVC water supply, bathroom suite & shaft stack standards.'
               })}
               target="_blank"
               rel="noopener noreferrer"

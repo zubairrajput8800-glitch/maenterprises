@@ -310,8 +310,11 @@ export default function Home() {
 
                 <a
                   href={getWhatsAppEnquiryUrl({
-                    department: 'Plumbing',
-                    serviceName: 'Plumbing & Sanitary Solutions'
+                    section: 'Core Specializations',
+                    department: 'Plumbing & Sanitary Solutions',
+                    serviceName: 'Plumbing & Sanitary Solutions (48 Services)',
+                    price: '₹8,000 – ₹45,000+',
+                    details: 'Bathroom Sada (₹8,000) & Premium (₹12,000), Concealed CPVC (₹9,000), Complete 2/3/4 BHK Packages (from ₹45,000). Site Inspection: ₹1,500.'
                   })}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -392,8 +395,11 @@ export default function Home() {
 
                 <a
                   href={getWhatsAppEnquiryUrl({
+                    section: 'Core Specializations',
                     department: 'Civil & Plumbing Contractor',
-                    serviceName: 'Sewer, Drain & Pipeline Contracting'
+                    serviceName: 'Civil, Sewer & Pipeline Contracting',
+                    price: '₹250 – ₹12,000',
+                    details: 'Sewer & Drain Line (₹350–650/m), Water Pipeline (₹250–450/m), Brick Chamber (₹5,000–9,000), RCC Chamber (₹7,000–12,000). Detailed Site Inspection + BOQ: ₹3,500.'
                   })}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -487,9 +493,13 @@ export default function Home() {
 
                     <a
                       href={getWhatsAppEnquiryUrl({
+                        section: 'Featured Plumbing Services',
                         department: 'Plumbing',
+                        category: svc.category,
                         serviceName: svc.name,
-                        price: svc.price
+                        price: svc.price,
+                        unit: svc.unit,
+                        details: svc.description
                       })}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -581,9 +591,11 @@ export default function Home() {
                   <div className="p-2.5 pt-0">
                     <a
                       href={getWhatsAppEnquiryUrl({
+                        section: '7 Core Contracting Services',
                         department: 'Civil & Plumbing Contractor',
                         serviceName: svc.title,
-                        price: svc.rate
+                        price: svc.rate,
+                        details: svc.desc
                       })}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -658,9 +670,13 @@ export default function Home() {
 
                       <a
                         href={getWhatsAppEnquiryUrl({
-                          department: 'Civil & Plumbing',
+                          section: 'Official Contractor Indicative Rate List',
+                          department: 'Civil & Plumbing Contractor',
+                          category: item.badge || 'Indicative Rate',
                           serviceName: item.name,
-                          price: `${item.rateRange} / ${item.unit}`
+                          price: item.rateRange,
+                          unit: item.unit,
+                          details: item.description
                         })}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -778,7 +794,13 @@ export default function Home() {
                       Call 8800984286
                     </a>
                     <a
-                      href="https://wa.me/918800984286"
+                      href={getWhatsAppEnquiryUrl({
+                        section: 'Contractor Hub & Workshop Banner',
+                        department: 'Civil & Plumbing Contractor',
+                        serviceName: 'Ghaziabad, Masuri, Noida & Greater Noida Contracting Enquiry',
+                        location: 'Ghaziabad City, Masuri, Noida, Greater Noida & Delhi NCR',
+                        details: 'Operating base & workshop with verified field teams. Payment Milestones: 30% Advance, 40% During Work, 30% Completion.'
+                      })}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex-1 py-2 rounded-xl bg-[#1E9BF0] text-white font-bold text-xs text-center hover:bg-[#1880c7] transition-colors"
@@ -862,7 +884,13 @@ export default function Home() {
                     Call: 8800984286
                   </a>
                   <a
-                    href="https://wa.me/918800984286"
+                    href={getWhatsAppEnquiryUrl({
+                      section: 'Official Contractor Rate Template Flyer',
+                      department: 'Civil & Plumbing Contractor',
+                      serviceName: 'Contractor Rate List & Turnkey Project Enquiry',
+                      location: 'Ghaziabad City (Masuri), Noida, Greater Noida & Delhi NCR',
+                      details: 'Enquiry from the Official Contractor Template & Rate List Flyer (30%-40%-30% payment milestones).'
+                    })}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-4 py-2 rounded-xl bg-[#1E9BF0] font-bold text-white hover:bg-[#1880c7]"
@@ -1214,9 +1242,13 @@ export default function Home() {
 
                             <a
                               href={getWhatsAppEnquiryUrl({
-                                department: 'Plumbing',
+                                section: 'Official 2026 Standardized Rate Card',
+                                department: svc.serviceType === 'plumbing' ? 'Plumbing' : 'Civil & Plumbing',
+                                category: svc.category,
                                 serviceName: svc.name,
-                                price: svc.priceFormatted
+                                price: svc.priceFormatted,
+                                unit: svc.unit,
+                                details: svc.description
                               })}
                               target="_blank"
                               rel="noopener noreferrer"
@@ -1324,9 +1356,13 @@ export default function Home() {
                             </a>
                             <a
                               href={getWhatsAppEnquiryUrl({
-                                department: 'Plumbing',
+                                section: 'Official 2026 Standardized Rate Card (Table)',
+                                department: svc.serviceType === 'plumbing' ? 'Plumbing' : 'Civil & Plumbing',
+                                category: svc.category,
                                 serviceName: svc.name,
-                                price: svc.priceFormatted
+                                price: svc.priceFormatted,
+                                unit: svc.unit,
+                                details: svc.description
                               })}
                               target="_blank"
                               rel="noopener noreferrer"
@@ -1434,9 +1470,12 @@ export default function Home() {
 
                   <a
                     href={getWhatsAppEnquiryUrl({
+                      section: 'Visit & Inspection Charges',
                       department: visit.badge || 'Site Inspection',
+                      category: visit.badge,
                       serviceName: visit.title,
-                      price: visit.price
+                      price: visit.price,
+                      details: visit.notes ? `${visit.description} (${visit.notes})` : visit.description
                     })}
                     target="_blank"
                     rel="noopener noreferrer"

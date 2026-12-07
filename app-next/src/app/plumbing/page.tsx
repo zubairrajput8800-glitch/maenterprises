@@ -78,9 +78,13 @@ export default function PlumbingPage() {
 
                 <a
                   href={getWhatsAppEnquiryUrl({
+                    section: 'Plumbing Services Hero Banner',
                     department: 'Plumbing',
-                    serviceName: 'Plumbing Consultation & Inspection',
-                    price: '₹1,500'
+                    serviceName: 'Plumbing Consultation & Site Inspection',
+                    price: '₹1,500',
+                    unit: 'site inspection',
+                    location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                    details: '48 verified plumbing services from 2026 Price List, pressure-tested CPVC & drainage joints, complete flat packages from ₹45,000.'
                   })}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -222,9 +226,13 @@ export default function PlumbingPage() {
 
                   <a
                     href={getWhatsAppEnquiryUrl({
+                      section: 'Plumbing Services — 48 Verified Items',
                       department: 'Plumbing',
+                      category: svc.category,
                       serviceName: svc.name,
-                      price: svc.priceFormatted
+                      price: svc.priceFormatted,
+                      unit: svc.unit,
+                      details: svc.description
                     })}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -259,9 +267,13 @@ export default function PlumbingPage() {
               <p className="text-xs text-slate-300">Complete bathrooms, kitchen lines, drainage stack connections, and fixture fitting.</p>
               <a
                 href={getWhatsAppEnquiryUrl({
+                  section: 'Complete Flat Plumbing Packages',
                   department: 'Plumbing',
+                  category: 'Apartment Standard',
                   serviceName: 'Complete 2 BHK Plumbing Package',
-                  price: '₹45,000'
+                  price: '₹45,000',
+                  unit: 'turnkey package',
+                  details: 'Complete bathrooms, kitchen lines, drainage stack connections, and fixture fitting.'
                 })}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -281,9 +293,13 @@ export default function PlumbingPage() {
               <p className="text-xs text-slate-200">Full 3-bathroom sanitaryware, kitchen drainage, utility balcony connections, and testing.</p>
               <a
                 href={getWhatsAppEnquiryUrl({
+                  section: 'Complete Flat Plumbing Packages',
                   department: 'Plumbing',
+                  category: 'Spacious Living (Most Popular)',
                   serviceName: 'Complete 3 BHK Plumbing Package',
-                  price: '₹60,000'
+                  price: '₹60,000',
+                  unit: 'turnkey package',
+                  details: 'Full 3-bathroom sanitaryware, kitchen drainage, utility balcony connections, and pressure testing.'
                 })}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -300,9 +316,13 @@ export default function PlumbingPage() {
               <p className="text-xs text-slate-300">Extensive 4-bathroom sanitary setup, multiple balconies, servant toilet, and pressure calibration.</p>
               <a
                 href={getWhatsAppEnquiryUrl({
+                  section: 'Complete Flat Plumbing Packages',
                   department: 'Plumbing',
+                  category: 'Luxury Residences',
                   serviceName: 'Complete 4 BHK Plumbing Package',
-                  price: '₹80,000'
+                  price: '₹80,000',
+                  unit: 'turnkey package',
+                  details: 'Extensive 4-bathroom sanitary setup, multiple balconies, servant toilet, and pressure calibration.'
                 })}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -356,9 +376,12 @@ export default function PlumbingPage() {
 
                   <a
                     href={getWhatsAppEnquiryUrl({
+                      section: 'Plumbing Page — Visit & Inspection Rates',
                       department: visit.badge || 'Plumbing',
+                      category: visit.badge,
                       serviceName: visit.title,
-                      price: visit.price
+                      price: visit.price,
+                      details: visit.notes ? `${visit.description} (${visit.notes})` : visit.description
                     })}
                     target="_blank"
                     rel="noopener noreferrer"

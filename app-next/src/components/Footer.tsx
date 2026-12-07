@@ -100,8 +100,11 @@ export default function Footer() {
 
             <a
               href={getWhatsAppEnquiryUrl({
+                section: 'Footer Quick Quote Banner',
                 department: 'Plumbing & Civil',
-                serviceName: 'General Consultation & Rate Inquiry'
+                serviceName: 'General Consultation & 2026 Rate Inquiry',
+                location: 'Noida, Greater Noida (Begampur), Ghaziabad (Masuri) & Delhi NCR',
+                details: 'Transparent 2026 starting rates, verified technicians, sanitary installations, sewer lines & RCC/brick chambers.'
               })}
               target="_blank"
               rel="noopener noreferrer"

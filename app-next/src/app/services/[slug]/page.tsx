@@ -267,9 +267,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               <div className="space-y-2.5 pt-2">
                 <a
                   href={getWhatsAppEnquiryUrl({
-                    department: service.categoryTag || 'General Enquiry',
+                    section: `Service Detail — ${service.title}`,
+                    department: service.categoryTag || 'Plumbing & Civil',
                     serviceName: service.title,
-                    price: service.pricing.startingPrice
+                    price: service.pricing.startingPrice,
+                    location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                    details: service.shortDesc || 'Verified site inspection, laser measurements, specified material brands & itemized BOQ.'
                   })}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -385,9 +388,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                         <span className="text-base font-black text-emerald-600">{p.pricing.starting}</span>
                         <a
                           href={getWhatsAppEnquiryUrl({
+                            section: 'Master Plumbing Services & Rates',
                             department: 'Plumbing',
+                            category: p.tag,
                             serviceName: p.title,
-                            price: p.pricing.starting
+                            price: p.pricing.starting,
+                            details: `${p.desc} (Labour: ${p.pricing.labour})`
                           })}
                           target="_blank"
                           rel="noopener noreferrer"

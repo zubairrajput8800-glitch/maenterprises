@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import EnquiryForm from '../../components/ui/EnquiryForm';
 import { companyConfig } from '../../data/companyConfig';
+import { getWhatsAppEnquiryUrl } from '../../lib/whatsapp';
 import { locationsData } from '../../data/locationsData';
 import {
   Phone,
@@ -132,7 +133,14 @@ export default function ContactPage() {
               </a>
 
               <a
-                href="https://wa.me/918800984286"
+                href={getWhatsAppEnquiryUrl({
+                  section: 'Contact Page — Instant WhatsApp Desk',
+                  department: 'Plumbing & Civil',
+                  serviceName: 'Direct Site Photo & Location Enquiry',
+                  location: 'Begampur (Greater Noida) / Masuri (Ghaziabad) / Noida / Delhi NCR',
+                  details: 'Direct technical support for leakage, pipelines, bathroom fittings, sewer lines & site inspection booking.',
+                  customRequirement: 'I am sharing site photos / location details for inspection and rate estimate.'
+                })}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-4 p-4 rounded-2xl bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-400 transition-all group"

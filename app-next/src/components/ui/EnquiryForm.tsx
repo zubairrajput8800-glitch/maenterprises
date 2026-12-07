@@ -101,6 +101,7 @@ export default function EnquiryForm({
     ].filter(Boolean).join('\n');
 
     const whatsappUrl = getWhatsAppEnquiryUrl({
+      section: 'Website Quote & Booking Form',
       department,
       serviceName: `${service} - ${selectedVisitObj.title}`,
       price: selectedVisitObj.price,

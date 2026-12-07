@@ -1,10 +1,11 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { companyConfig } from '../data/companyConfig';
 import { locationsData } from '../data/locationsData';
+import { getWhatsAppEnquiryUrl } from '../lib/whatsapp';
 import BrandLogo from './BrandLogo';
 import {
   Phone,
@@ -24,9 +25,36 @@ import {
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [locationsDropdownOpen, setLocationsDropdownOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const handleOutsideInteraction = (event: MouseEvent | TouchEvent) => {
+      if (headerRef.current && !headerRef.current.contains(event.target as Node)) {
+        setMobileMenuOpen(false);
+        setLocationsDropdownOpen(false);
+      }
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMobileMenuOpen(false);
+        setLocationsDropdownOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleOutsideInteraction);
+    document.addEventListener('touchstart', handleOutsideInteraction, { passive: true });
+    document.addEventListener('keydown', handleKeyDown);
+
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideInteraction);
+      document.removeEventListener('touchstart', handleOutsideInteraction);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, []);
 
   return (
-    <header className="sticky top-0 z-50 shadow-lg">
+    <header ref={headerRef} className="sticky top-0 z-50 shadow-lg">
       {/* Top Notification & Service Area Banner */}
       <div className="bg-[#07153D] text-white text-[11px] sm:text-xs py-1.5 px-3 sm:px-4 border-b border-blue-900/40">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-slate-300">
@@ -49,7 +77,14 @@ export default function Navbar() {
             </span>
             <span className="hidden md:inline-block text-slate-600">|</span>
             <a
-              href="https://wa.me/918800984286"
+              href={getWhatsAppEnquiryUrl({
+                section: 'Top Helpline Bar',
+                department: 'Plumbing & Civil',
+                serviceName: 'Instant Helpline & Site Visit Dispatch',
+                location: 'Noida, Greater Noida, Ghaziabad (Masuri) & Delhi NCR',
+                details: 'Paid emergency breakdown visits & scheduled site inspections available (8 AM – 9 PM).',
+                customRequirement: 'Please share technician availability and earliest visit slot.'
+              })}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-semibold text-emerald-400 hover:text-emerald-300 transition-colors"
@@ -66,7 +101,15 @@ export default function Navbar() {
       <div className="bg-white/95 backdrop-blur-md border-b border-slate-200 text-[#0B1F5C]">
       <nav className="max-w-7xl mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex items-center justify-between gap-2 sm:gap-4">
         {/* Brand Logo - Transparent User Logo */}
-        <Link href="/" className="flex items-center group shrink-0 py-0.5 max-w-[205px] sm:max-w-[245px] md:max-w-none" aria-label="M A ENTERPRISES Home">
+        <Link
+          href="/"
+          onClick={() => {
+            setMobileMenuOpen(false);
+            setLocationsDropdownOpen(false);
+          }}
+          className="flex items-center group shrink-0 py-0.5 max-w-[205px] sm:max-w-[245px] md:max-w-none"
+          aria-label="M A ENTERPRISES Home"
+        >
           <div className="relative flex items-center group-hover:scale-[1.02] transition-transform duration-300">
             <Image
               src="/assets/ma-enterprises-header-logo-clean.png"
@@ -185,7 +228,13 @@ export default function Navbar() {
           </a>
 
           <a
-            href="https://wa.me/918800984286"
+            href={getWhatsAppEnquiryUrl({
+              section: 'Header Quick Connect',
+              department: 'Plumbing & Civil',
+              serviceName: 'General Consultation & 2026 Rate Enquiry',
+              location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+              details: '48 Plumbing Services, Civil & Sewer Pipeline Contracting, and Transparent 2026 Price List.'
+            })}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2 rounded-xl bg-[#1E9BF0] hover:bg-[#1880c7] text-white font-bold text-xs shadow-md shadow-sky-500/20 transition-all hover:scale-105"
@@ -307,9 +356,16 @@ export default function Navbar() {
             </a>
 
             <a
-              href="https://wa.me/918800984286"
+              href={getWhatsAppEnquiryUrl({
+                section: 'Mobile Navigation Drawer',
+                department: 'Plumbing & Civil',
+                serviceName: 'Mobile Quick Booking & Estimate',
+                location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                details: '48 Plumbing Services, Civil Contracting, Visit & Inspection Charges (2026 Price List).'
+              })}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
               className="flex items-center justify-center gap-2 py-2.5 rounded-lg bg-[#1E9BF0] text-white font-bold text-sm"
             >
               <MessageCircle className="w-4 h-4" />

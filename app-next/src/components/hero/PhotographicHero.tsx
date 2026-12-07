@@ -79,8 +79,11 @@ export default function PhotographicHero() {
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-3.5 pt-2">
             <a
               href={getWhatsAppEnquiryUrl({
+                section: 'Hero Banner',
                 department: 'Plumbing & Civil',
-                serviceName: 'General Site Consultation & Estimate'
+                serviceName: 'General Site Consultation & Estimate',
+                location: 'Noida, Greater Noida, Ghaziabad & Delhi NCR',
+                details: '48 Plumbing Services, Civil & Sewer Works, Pressure-Tested Piping & Complete Flat Packages (Site visits from ₹1,000).'
               })}
               target="_blank"
               rel="noopener noreferrer"

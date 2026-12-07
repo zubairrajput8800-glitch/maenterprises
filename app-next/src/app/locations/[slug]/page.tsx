@@ -222,9 +222,11 @@ export default async function LocationDetailPage({ params }: LocationPageProps) 
               <div className="space-y-2.5 pt-2">
                 <a
                   href={getWhatsAppEnquiryUrl({
-                    department: 'General Enquiry',
-                    serviceName: `Site Inspection in ${location.city}`,
-                    location: location.city
+                    section: `Service Area Page — ${location.city}`,
+                    department: 'Plumbing & Civil',
+                    serviceName: `Site Inspection & Work Booking in ${location.city}`,
+                    location: `${location.city} (${location.featuredAreas.slice(0, 3).join(', ')})`,
+                    details: `Local technician dispatch across ${location.city} sectors & societies. Site inspection charges remain separate from work charges.`
                   })}
                   target="_blank"
                   rel="noopener noreferrer"

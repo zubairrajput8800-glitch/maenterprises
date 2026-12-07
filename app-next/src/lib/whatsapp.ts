@@ -7,7 +7,11 @@
 export interface WhatsAppEnquiryParams {
   department: 'Plumbing' | 'Civil' | string;
   serviceName: string;
+  section?: string | null;
+  category?: string | null;
   price?: string | number | null;
+  unit?: string | null;
+  details?: string | null;
   location?: string | null;
   customRequirement?: string | null;
 }
@@ -31,10 +35,19 @@ export function buildWhatsAppMessage(params: WhatsAppEnquiryParams): string {
   const department = params.department || 'Plumbing';
   const serviceName = params.serviceName || 'General Enquiry';
 
-  const lines: string[] = [
-    `🔧 *Department:* ${department}`,
-    `🛠️ *Selected Service:* ${serviceName}`
-  ];
+  const lines: string[] = [];
+
+  if (params.section && params.section.trim()) {
+    lines.push(`✨ *Inquiry Section:* ${params.section.trim()}`);
+  }
+
+  lines.push(`🔧 *Department:* ${department}`);
+
+  if (params.category && params.category.trim()) {
+    lines.push(`🏷️ *Category:* ${params.category.trim()}`);
+  }
+
+  lines.push(`🛠️ *Selected Service:* ${serviceName}`);
 
   if (params.price !== undefined && params.price !== null) {
     const rawPrice = String(params.price).trim();
@@ -42,14 +55,19 @@ export function buildWhatsAppMessage(params: WhatsAppEnquiryParams): string {
       const formattedPrice = typeof params.price === 'number'
         ? `₹${params.price.toLocaleString('en-IN')}`
         : rawPrice;
-      lines.push(`💰 *Price:* ${formattedPrice}`);
+      const unitSuffix = params.unit && params.unit.trim() ? ` (${params.unit.trim()})` : '';
+      lines.push(`💰 *Starting Rate:* ${formattedPrice}${unitSuffix}`);
     }
+  }
+
+  if (params.details && params.details.trim()) {
+    lines.push(`📋 *Scope / Details:* ${params.details.trim()}`);
   }
 
   if (params.location) {
     const cleanLocation = params.location.trim();
     if (cleanLocation && cleanLocation !== 'undefined' && cleanLocation !== 'null') {
-      lines.push(`📍 *Location:* ${cleanLocation}`);
+      lines.push(`📍 *Service Location:* ${cleanLocation}`);
     }
   }
 
@@ -57,7 +75,7 @@ export function buildWhatsAppMessage(params: WhatsAppEnquiryParams): string {
 
   const requirementText = params.customRequirement && params.customRequirement.trim()
     ? params.customRequirement.trim()
-    : 'Please share availability, technician visit details, and quotation.';
+    : 'Please share availability, technician visit details, and itemized quotation.';
 
   return `👋 *Hello!*
 
