@@ -91,7 +91,7 @@ export const contractorIndicativeRates: ContractorIndicativeRate[] = [
     unit: 'Per Meter',
     category: 'Sewer Line Work',
     description: 'Underground heavy-duty SWR sewer main line laying in excavated trench with standard gradient leveling.',
-    image: '/assets/civil-sewer-pipeline-contracting.jpg',
+    image: '/assets/sewer-pipeline-trench-hd.jpg',
     badge: 'Underground'
   },
   {
@@ -202,7 +202,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹350 – 650',
     unit: 'Per Meter',
     description: 'Underground heavy-duty SWR sewer main line laying in excavated trench with standard gradient leveling.',
-    image: '/assets/civil-sewer-pipeline-contracting.jpg'
+    image: '/assets/sewer-pipeline-trench-hd.jpg'
   },
   {
     id: 'civil-drain-line',
