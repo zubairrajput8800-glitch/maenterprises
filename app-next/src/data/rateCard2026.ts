@@ -279,7 +279,7 @@ export const all77Services: SingleRateItem[] = [
     priceFormatted: '₹12,000',
     unit: 'starting price',
     description: 'Luxury bathroom fixture installation for branded concealed diverters, thermostatic mixers, rain showers, and designer counters.',
-    image: '/assets/real-bathroom-premium.jpg'
+    image: '/assets/bathroom-premium-fitting-hd.webp'
   },
   {
     id: 'plumb-cpvc-concealed-bath',
