@@ -20,18 +20,18 @@ import {
 export default function PhotographicHero() {
   return (
     <section className="relative w-full min-h-[580px] lg:min-h-[680px] flex items-center bg-[#071333] text-white overflow-hidden border-b border-blue-900/60">
-      {/* 1. High-Definition Background Image */}
-      <div className="absolute inset-0 z-0">
+      {/* 1. High-Definition Full-Width Background Image */}
+      <div className="absolute inset-0 z-0 w-full">
         <Image
-          src="/assets/hero-plumbing-sanitary-hd.png"
+          src="/assets/hero-plumbing-fullwidth-hd.jpg"
           alt="Professional Plumbing & Sanitary Ware Services by MA Enterprises"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-right opacity-85 scale-100"
+          className="object-cover object-center opacity-85 w-full h-full"
         />
         {/* Navy & Blue Brand Vignette Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C]/95 via-[#0B1F5C]/65 to-transparent z-10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C]/92 via-[#0B1F5C]/65 to-[#0B1F5C]/25 z-10" />
         <div className="absolute inset-0 bg-gradient-to-t from-[#061233]/80 via-transparent to-[#0B1F5C]/40 z-10" />
       </div>
 
