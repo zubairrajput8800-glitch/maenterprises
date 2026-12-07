@@ -23,16 +23,16 @@ export default function PhotographicHero() {
       {/* 1. High-Definition Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="/assets/hero-plumber-hd.jpg"
-          alt="Professional Plumbing & Civil Services by MA Enterprises"
+          src="/assets/hero-plumbing-sanitary-hd.png"
+          alt="Professional Plumbing & Sanitary Ware Services by MA Enterprises"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-40 scale-100"
+          className="object-cover object-right opacity-85 scale-100"
         />
         {/* Navy & Blue Brand Vignette Overlays */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C] via-[#0B1F5C]/90 to-transparent z-10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#061233] via-transparent to-[#0B1F5C]/60 z-10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0B1F5C]/95 via-[#0B1F5C]/65 to-transparent z-10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#061233]/80 via-transparent to-[#0B1F5C]/40 z-10" />
       </div>
 
       {/* 2. Hero Content Container */}
